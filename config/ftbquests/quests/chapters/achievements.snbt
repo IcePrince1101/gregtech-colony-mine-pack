@@ -223,6 +223,78 @@
 			x: 7.2d
 			y: 3.6d
 		}
+		{
+			description: [
+				"Сдай 32 корпуса MV."
+				"Награда: скоро."
+			]
+			icon: "gtceu:mv_machine_hull"
+			id: "0000000000004331"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "Среднее напряжение"
+			tasks: [
+				{
+					id: "0000000000004334"
+					consume_items: true
+					type: "item"
+					item: "gtceu:mv_machine_hull"
+					count: 32L
+				}
+			]
+			title: "32 корпуса"
+			x: 10.8d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Сдай 128 хороших схем."
+				"Награда: скоро."
+			]
+			icon: "gtceu:good_electronic_circuit"
+			id: "0000000000004332"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "Среднее напряжение"
+			tasks: [
+				{
+					id: "0000000000004335"
+					consume_items: true
+					type: "item"
+					item: "gtceu:good_electronic_circuit"
+					count: 128L
+				}
+			]
+			title: "128 схем"
+			x: 10.8d
+			y: 1.8d
+		}
+		{
+			description: [
+				"Сдай 64 мотора MV."
+				"Награда: скоро."
+			]
+			icon: "gtceu:mv_electric_motor"
+			id: "0000000000004333"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "Среднее напряжение"
+			tasks: [
+				{
+					id: "0000000000004336"
+					consume_items: true
+					type: "item"
+					item: "gtceu:mv_electric_motor"
+					count: 64L
+				}
+			]
+			title: "64 мотора MV"
+			x: 10.8d
+			y: 3.6d
+		}
 	]
 	subtitle: "Награда: скоро."
 	title: "Достижения"

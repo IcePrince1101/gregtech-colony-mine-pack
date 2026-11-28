@@ -10,7 +10,7 @@ hash = "7d3c49d7e7e727780c29a20201b7dd4696c8948def989a1fe9095bc342b90557"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/achievements.snbt"
-hash = "845f855fcb95a06c971f93495ec31cf48321465e8e4464f0dba3cd2a33f53166"
+hash = "f1d3de5a8660a6117e26d60ac69fa51435b2b8b81559c2d9f492f75c08714250"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bronze_draft.snbt"
@@ -26,7 +26,7 @@ hash = "20b86c10d738962a198cbebd1cf32a1b950b28e4f9960990c248da86ba3da570"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/energy.snbt"
-hash = "82155b41b2222c3e323296c5dd0b8c7d95151791a4f658055940b0ad8b8342f0"
+hash = "5370a1ebbe0bdf067e60831f556a2eaa88da1cc2bf7059e0334d262bf8cbe415"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ev.snbt"
@@ -34,7 +34,7 @@ hash = "e19d2415157c2eb3f5d8b309b6d006231031d000e99fdbc27c46b13b1e4e3058"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/hv.snbt"
-hash = "72ac476b340bd96754c75380093be6a266588ccaa67ba2b7bee1eded87765711"
+hash = "962e546b956f66dd7944f618d532235acb44bfa32b1042936e9eaa8d03a9d1ff"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/iv.snbt"
@@ -57,8 +57,8 @@ file = "config/ftbquests/quests/chapters/magic_energy.snbt"
 hash = "5c596eba606090458f0ac0aabb21be422fb4b2156ec8e3a1d6eb48d45498f3a5"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/mv.snbt"
-hash = "9063deefdb6e5392e12d5dc5d176c7b0d27b0854b553a94ccdce7a725d952b11"
+file = "config/ftbquests/quests/chapters/mv_draft.snbt"
+hash = "5c5aae1a78c5bcdc68adb04a4ee595aa4875cf7856b6f0dba35223e6b4ab06f7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/stone_draft.snbt"
@@ -178,7 +178,7 @@ hash = "dadbf21b18c54636de3ed840393b6c5ca05ec286f51a1e80208a80a9b362af1e"
 
 [[files]]
 file = "kubejs/server_scripts/audit/recipe_audit.js"
-hash = "ffd14cba9bdba48e69a0495dadbf35f21566bae6f7c8a59c62d094abef801254"
+hash = "8a91fe17449d81637cb08acaec0bc6b4b646b939e7ed193111145c0a05c88f7d"
 
 [[files]]
 file = "kubejs/server_scripts/eras/ev.js"

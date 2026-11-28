@@ -1,0 +1,587 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "mv_draft"
+	group: "000000000000309F"
+	icon: "gtceu:vacuum_freezer"
+	id: "00000000000041F6"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"0000000000004511"
+			]
+			description: [
+				"Корпус MV. Сеть этой эпохи держит 128 EU/т."
+				"В рецепте пластины кованого железа и алюминия, медный кабель и корпус из алюминиевых пластин."
+			]
+			icon: "gtceu:mv_machine_hull"
+			id: "0000000000004801"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "128 EU/т"
+			tasks: [
+				{
+					id: "00000000000048C1"
+					type: "item"
+					item: "gtceu:mv_machine_hull"
+				}
+			]
+			title: "Корпус MV"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0000000000004801"
+			]
+			description: [
+				"Морозильный корпус. Алюминиевые пластины и рама, сборщик на 16 EU/т."
+			]
+			icon: "gtceu:frostproof_machine_casing"
+			id: "0000000000004802"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Стенка морозильника"
+			tasks: [
+				{
+					id: "00000000000048C2"
+					type: "item"
+					item: "gtceu:frostproof_machine_casing"
+				}
+			]
+			title: "Морозильный корпус"
+			x: 0.0d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"0000000000004801"
+			]
+			description: [
+				"Мотор MV. Медный кабель, двойной провод купроникеля, стержни алюминия и магнитной стали."
+				"Собирается на верстаке. Сборщик делает то же на 30 EU/т."
+			]
+			icon: "gtceu:mv_electric_motor"
+			id: "0000000000004803"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Привод эпохи"
+			tasks: [
+				{
+					id: "00000000000048C3"
+					type: "item"
+					item: "gtceu:mv_electric_motor"
+				}
+			]
+			title: "Мотор MV"
+			x: 0.0d
+			y: 3.2d
+		}
+		{
+			dependencies: [
+				"0000000000004511"
+			]
+			description: [
+				"Фенольная плата. Древесная пыль и клей в сборщике на 30 EU/т."
+				"Хорошая плата вокруг неё обматывается серебряным проводом."
+			]
+			icon: "gtceu:phenolic_circuit_board"
+			id: "0000000000004810"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Плата"
+			tasks: [
+				{
+					id: "00000000000048C4"
+					type: "item"
+					item: "gtceu:phenolic_circuit_board"
+				}
+			]
+			title: "Фенольная плата"
+			x: 4.6d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0000000000004511"
+			]
+			description: [
+				"Диод. Мелкая пыль арсенида галлия и жидкое стекло в сборщике на 30 EU/т."
+				"Пыль мешается из галлия и мышьяка. Слиток печи для диода не нужен."
+			]
+			icon: "gtceu:diode"
+			id: "0000000000004811"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Компонент схемы"
+			tasks: [
+				{
+					id: "00000000000048C5"
+					type: "item"
+					item: "gtceu:diode"
+				}
+			]
+			title: "Диод"
+			x: 4.6d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"0000000000004810"
+				"0000000000004811"
+			]
+			description: [
+				"Хорошая электронная схема. Верстак: диоды, стальная пластина, две базовые схемы, хорошая плата и медный провод."
+				"Сборщик схем делает ту же плату на 30 EU/т."
+			]
+			icon: "gtceu:good_electronic_circuit"
+			id: "0000000000004812"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Схема MV"
+			tasks: [
+				{
+					id: "00000000000048C6"
+					type: "item"
+					item: "gtceu:good_electronic_circuit"
+				}
+			]
+			title: "Хорошая схема"
+			x: 4.6d
+			y: 3.2d
+		}
+		{
+			dependencies: [
+				"0000000000004511"
+			]
+			description: [
+				"Одиночный медный кабель. На нём работают машины MV."
+			]
+			icon: "gtceu:copper_single_cable"
+			id: "0000000000004820"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Линия 128 EU/т"
+			tasks: [
+				{
+					id: "00000000000048C7"
+					type: "item"
+					item: "gtceu:copper_single_cable"
+				}
+			]
+			title: "Медный кабель"
+			x: -4.6d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0000000000004803"
+				"0000000000004812"
+				"0000000000004820"
+			]
+			description: [
+				"Паровая турбина MV отдаёт 128 EU/т."
+				"Пока люка нет, она кормит первые станки эпохи. В рецепте корпус, мотор, бронзовый ротор, стальная труба и хорошая схема."
+			]
+			icon: "gtceu:mv_steam_turbine"
+			id: "0000000000004821"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Первый ток MV"
+			tasks: [
+				{
+					id: "00000000000048C8"
+					type: "item"
+					item: "gtceu:mv_steam_turbine"
+				}
+			]
+			title: "Паровая турбина MV"
+			x: -4.6d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"0000000000004821"
+			]
+			description: [
+				"Катушка MV и чип ULPIC. Оба рецепта на 120 EU/т."
+				"Катушка собирается из магнитной стали и тонкой алюминиевой проволоки. Чип режется с пластины, пластина с були кремния. Буля просит домну на 1784 K и ту же линию 120 EU/т."
+			]
+			icon: "gtceu:mv_voltage_coil"
+			id: "0000000000004822"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Для люка"
+			tasks: [
+				{
+					id: "00000000000048C9"
+					type: "item"
+					item: "gtceu:mv_voltage_coil"
+				}
+				{
+					id: "00000000000048CA"
+					type: "item"
+					item: "gtceu:ulpic_chip"
+				}
+			]
+			title: "Катушка и чип"
+			x: -4.6d
+			y: 3.2d
+		}
+		{
+			dependencies: [
+				"0000000000004801"
+				"0000000000004822"
+			]
+			description: [
+				"Люк энергии MV. Корпус, два медных кабеля, катушка и чип."
+				"Через него домна и морозильник принимают один ампер 128 EU/т."
+			]
+			icon: "gtceu:mv_energy_input_hatch"
+			id: "0000000000004823"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Ввод в мультиблок"
+			tasks: [
+				{
+					id: "00000000000048CB"
+					type: "item"
+					item: "gtceu:mv_energy_input_hatch"
+				}
+			]
+			title: "Люк энергии MV"
+			x: -4.6d
+			y: 4.8d
+		}
+		{
+			dependencies: [
+				"0000000000004511"
+			]
+			description: [
+				"Механическая помпа. Шестерня и жидкостная труба Create."
+			]
+			icon: "create:mechanical_pump"
+			id: "0000000000004830"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Create"
+			tasks: [
+				{
+					id: "00000000000048CC"
+					type: "item"
+					item: "create:mechanical_pump"
+				}
+			]
+			title: "Помпа"
+			x: 8.4d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0000000000004511"
+			]
+			description: [
+				"Водная эссенция. Морозильник ставит её в середину рецепта."
+			]
+			icon: "ars_nouveau:water_essence"
+			id: "0000000000004831"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Ars Nouveau"
+			tasks: [
+				{
+					id: "00000000000048CD"
+					type: "item"
+					item: "ars_nouveau:water_essence"
+				}
+			]
+			title: "Водная эссенция"
+			x: 8.4d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"0000000000004801"
+				"0000000000004802"
+				"0000000000004823"
+				"0000000000004830"
+				"0000000000004831"
+			]
+			description: [
+				"Вакуумный морозильник. Помпа Create, корпус MV, морозильный корпус и водная эссенция."
+				"Горячий слиток он остужает на 120 EU/т. Кантал, первый такой сплав, плавится на 480 EU/т: это уже следующая эпоха."
+			]
+			icon: "gtceu:vacuum_freezer"
+			id: "0000000000004840"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "00000000000048F1"
+					stage: "era_mv"
+					team_reward: false
+					type: "gamestage"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Ключ эпохи"
+			tasks: [
+				{
+					id: "00000000000048CE"
+					type: "item"
+					item: "gtceu:vacuum_freezer"
+				}
+			]
+			title: "Вакуумный морозильник"
+			x: 0.0d
+			y: 6.6d
+		}
+		{
+			dependencies: [
+				"0000000000004803"
+			]
+			description: [
+				"Поршень и роборука MV. Рука нужна сборщику."
+			]
+			icon: "gtceu:mv_robot_arm"
+			id: "0000000000004850"
+			optional: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Детали станков"
+			tasks: [
+				{
+					id: "00000000000048D0"
+					type: "item"
+					item: "gtceu:mv_electric_piston"
+				}
+				{
+					id: "00000000000048D1"
+					type: "item"
+					item: "gtceu:mv_robot_arm"
+				}
+			]
+			title: "Поршень и рука"
+			x: -2.4d
+			y: 4.8d
+		}
+		{
+			dependencies: [
+				"0000000000004850"
+				"0000000000004812"
+			]
+			description: [
+				"Сборщик MV. Хорошая схема, корпус, прецизионный механизм и роборука."
+			]
+			icon: "gtceu:mv_assembler"
+			id: "0000000000004851"
+			optional: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Сборка"
+			tasks: [
+				{
+					id: "00000000000048D2"
+					type: "item"
+					item: "gtceu:mv_assembler"
+				}
+			]
+			title: "Сборщик MV"
+			x: -2.4d
+			y: 6.6d
+		}
+		{
+			dependencies: [
+				"0000000000004801"
+			]
+			description: [
+				"Кристалл сертиса. Сеть ME хранит и крафтит, но не даёт EU и не заменяет химию."
+			]
+			icon: "ae2:certus_quartz_crystal"
+			id: "0000000000004852"
+			optional: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Applied Energistics"
+			tasks: [
+				{
+					id: "00000000000048D3"
+					type: "item"
+					item: "ae2:certus_quartz_crystal"
+				}
+			]
+			title: "Сертис"
+			x: 4.6d
+			y: 4.8d
+		}
+		{
+			dependencies: [
+				"0000000000004852"
+				"0000000000004812"
+			]
+			description: [
+				"Зарядник и высекатель. В рецептах алюминий, хорошая схема, а у высекателя ещё корпус MV."
+				"Печати с метеорита сами процессор не собирают."
+			]
+			icon: "ae2:inscriber"
+			id: "0000000000004853"
+			optional: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Печати"
+			tasks: [
+				{
+					id: "00000000000048D4"
+					type: "item"
+					item: "ae2:charger"
+				}
+				{
+					id: "00000000000048D5"
+					type: "item"
+					item: "ae2:inscriber"
+				}
+			]
+			title: "Зарядник и высекатель"
+			x: 4.6d
+			y: 6.6d
+		}
+		{
+			dependencies: [
+				"0000000000004853"
+			]
+			description: [
+				"Контроллер держит каналы и устройства. Без него кабели не становятся сетью."
+				"Инженерный процессор дополнительно собирается в сборщике на 120 EU/т."
+			]
+			icon: "ae2:controller"
+			id: "0000000000004854"
+			optional: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Сеть ME"
+			tasks: [
+				{
+					id: "00000000000048D6"
+					type: "item"
+					item: "ae2:energy_acceptor"
+				}
+				{
+					id: "00000000000048D7"
+					type: "item"
+					item: "ae2:controller"
+				}
+			]
+			title: "Контроллер ME"
+			x: 4.6d
+			y: 8.2d
+		}
+		{
+			dependencies: [
+				"0000000000004812"
+			]
+			description: [
+				"Пасека. Хорошая схема и бронзовая пластина."
+			]
+			icon: "forestry:apiary"
+			id: "0000000000004855"
+			optional: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Forestry"
+			tasks: [
+				{
+					id: "00000000000048D8"
+					type: "item"
+					item: "forestry:apiary"
+				}
+			]
+			title: "Пасека"
+			x: 8.4d
+			y: 3.2d
+		}
+		{
+			dependencies: [
+				"0000000000004855"
+			]
+			description: [
+				"Мутатрон меняет вид пчелы. В рецепте хорошая схема и прочный корпус Forestry."
+			]
+			icon: "gendustry:mutatron"
+			id: "0000000000004856"
+			optional: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Gendustry"
+			tasks: [
+				{
+					id: "00000000000048D9"
+					type: "item"
+					item: "gendustry:mutatron"
+				}
+			]
+			title: "Мутатрон"
+			x: 8.4d
+			y: 4.8d
+		}
+		{
+			dependencies: [
+				"0000000000004801"
+				"0000000000004812"
+			]
+			description: [
+				"Фито-инсолятор, варщик и сборщик Thermal. В рецепте корпус и схема MV."
+				"Печь, дробилку и центрифугу Thermal заменяют станки GregTech."
+			]
+			icon: "thermal:machine_insolator"
+			id: "0000000000004857"
+			optional: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Thermal"
+			tasks: [
+				{
+					id: "00000000000048DA"
+					type: "item"
+					item: "thermal:machine_insolator"
+				}
+				{
+					id: "00000000000048DB"
+					type: "item"
+					item: "thermal:machine_brewer"
+				}
+				{
+					id: "00000000000048DC"
+					type: "item"
+					item: "thermal:machine_crafter"
+				}
+			]
+			title: "Станки Thermal"
+			x: -4.6d
+			y: 6.6d
+		}
+	]
+	subtitle: "Четыре ветки к морозильнику"
+	title: "4. MV"
+}
