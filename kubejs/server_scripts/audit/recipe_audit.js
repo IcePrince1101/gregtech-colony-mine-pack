@@ -159,12 +159,16 @@ ServerEvents.loaded(function (event) {
     'gtceu:electrolyzer/bauxite_electrolysis': false,
     'gtceu:electric_blast_furnace/blast_aluminium': false,
     'gtceu:electric_blast_furnace/blast_aluminium_gas': false,
+    'gtceu:electric_blast_furnace/blast_stainless_steel': false,
+    'gtceu:electric_blast_furnace/blast_stainless_steel_gas': false,
     'gtceu:extractor/tin_alloy_fluid': false
   }
   let voltageCap = {
     'gtceu:electrolyzer/bauxite_electrolysis': 32,
     'gtceu:electric_blast_furnace/blast_aluminium': 64,
     'gtceu:electric_blast_furnace/blast_aluminium_gas': 64,
+    'gtceu:electric_blast_furnace/blast_stainless_steel': 120,
+    'gtceu:electric_blast_furnace/blast_stainless_steel_gas': 120,
     'gtceu:extractor/tin_alloy_fluid': 32,
     'gtceu:alloy_smelter/brass_ingot': 32
   }
@@ -322,7 +326,31 @@ ServerEvents.loaded(function (event) {
     'gendustry:mutatron',
     'thermal:machine_insolator',
     'thermal:machine_brewer',
-    'thermal:machine_crafter'
+    'thermal:machine_crafter',
+    'gtceu:stainless_steel_ingot',
+    'gtceu:polyethylene_plate',
+    'gtceu:gold_single_cable',
+    'gtceu:hv_machine_hull',
+    'gtceu:hv_electric_motor',
+    'gtceu:hv_electric_pump',
+    'gtceu:advanced_integrated_circuit',
+    'gtceu:hv_steam_turbine',
+    'forbidden_arcanus:deorum_ingot',
+    'create:encased_fan',
+    'gtceu:filter_casing',
+    'gtceu:cleanroom',
+    'gtceu:hv_voltage_coil',
+    'gtceu:lpic_chip',
+    'gtceu:hv_energy_input_hatch',
+    'gtceu:kanthal_ingot',
+    'gtceu:kanthal_coil_block',
+    'gtceu:hv_conveyor_module',
+    'gtceu:hv_robot_arm',
+    'ae2:cell_component_16k',
+    'ae2:crafting_unit',
+    'ae2:molecular_assembler',
+    'bloodmagic:masterbloodorb',
+    'twilightforest:liveroot'
   ]
   if (itemRegistry) {
     let ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')

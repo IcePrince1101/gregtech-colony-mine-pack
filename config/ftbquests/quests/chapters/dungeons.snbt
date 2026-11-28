@@ -41,69 +41,6 @@
 		}
 		{
 			dependencies: [
-				"000000000000454E"
-				"000000000000303F"
-			]
-			description: [
-				"Печёночник растёт в Сумеречном лесу. Портал в измерение пускает только после высокой эпохи: раньше измерение выталкивает обратно. Рыцарский металл, огненный металл и стальной лист из сундуков леса тоже ждут эту отметку."
-			]
-			icon: "twilightforest:liveroot"
-			id: "0000000000003085"
-			rewards: [
-				{
-					id: "00000000000030F0"
-					table_id: 12443
-					team_reward: false
-					type: "random"
-				}
-			]
-			shape: "square"
-			size: 1.0d
-			subtitle: "Сумеречный лес"
-			tasks: [
-				{
-					id: "0000000000003086"
-					type: "item"
-					item: "twilightforest:liveroot"
-				}
-			]
-			title: "Печёночник"
-			x: 0
-			y: 4.8f
-		}
-		{
-			dependencies: [
-				"0000000000003085"
-			]
-			description: [
-				"Измерение Сумеречного леса открывается порталом, но квест засчитает само пребывание там. Боссы леса идут лестницей внутри мода. Гача этого квеста всё ещё из пула HV, без огненных слитков леса."
-			]
-			icon: "twilightforest:magic_map"
-			id: "0000000000003087"
-			rewards: [
-				{
-					id: "00000000000030F1"
-					table_id: 12443
-					team_reward: false
-					type: "random"
-				}
-			]
-			shape: "hexagon"
-			size: 1.0d
-			subtitle: "Измерение леса"
-			tasks: [
-				{
-					id: "0000000000003088"
-					type: "dimension"
-					dimension: "twilightforest:twilight_forest"
-				}
-			]
-			title: "Войти в чащу"
-			x: 0
-			y: 6.4f
-		}
-		{
-			dependencies: [
 				"0000000000003087"
 				"0000000000003043"
 			]
