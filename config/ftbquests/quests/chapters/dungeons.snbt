@@ -41,69 +41,6 @@
 		}
 		{
 			dependencies: [
-				"0000000000003087"
-				"0000000000003043"
-			]
-			description: [
-				"Амброзий, местное топливо и материал Эфира. Портал в небо пускает после экстремальной эпохи. Занитовые и гравититовые вещи из сундуков Эфира до этой отметки снимаются."
-			]
-			icon: "aether:ambrosium_shard"
-			id: "0000000000003089"
-			rewards: [
-				{
-					id: "00000000000030F2"
-					table_id: 12444
-					team_reward: false
-					type: "random"
-				}
-			]
-			shape: "square"
-			size: 1.0d
-			subtitle: "Эфир"
-			tasks: [
-				{
-					id: "000000000000308A"
-					type: "item"
-					item: "aether:ambrosium_shard"
-				}
-			]
-			title: "Осколок амброзия"
-			x: 2.6f
-			y: 6.4f
-		}
-		{
-			dependencies: [
-				"0000000000003089"
-			]
-			description: [
-				"Квест закрывается входом в Эфир. Данжи островов и боссы измерения остаются опаснее леса, но их добыча не заменяет квантовый процессор."
-			]
-			icon: "aether:aether_portal_frame"
-			id: "000000000000308B"
-			rewards: [
-				{
-					id: "00000000000030F3"
-					table_id: 12444
-					team_reward: false
-					type: "random"
-				}
-			]
-			shape: "hexagon"
-			size: 1.0d
-			subtitle: "Измерение Эфира"
-			tasks: [
-				{
-					id: "000000000000308C"
-					type: "dimension"
-					dimension: "aether:the_aether"
-				}
-			]
-			title: "Небесный портал"
-			x: 2.6f
-			y: 8.0d
-		}
-		{
-			dependencies: [
 				"000000000000308B"
 				"0000000000003047"
 			]

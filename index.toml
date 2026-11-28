@@ -10,7 +10,7 @@ hash = "7d3c49d7e7e727780c29a20201b7dd4696c8948def989a1fe9095bc342b90557"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/achievements.snbt"
-hash = "9dfbb310296ca958f7eaedcddc3bcf62610a471bb40bb986dc6ef180570e08b7"
+hash = "8dadbbfc70c838bbaa7c639f1964ddd5341a131bbad7ae4c87525a8c3602af16"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bronze_draft.snbt"
@@ -22,15 +22,15 @@ hash = "b375bede0a95e32c4fe5ae5c6c4bc3032f548dbda07952549ec76a95e7d8f2df"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeons.snbt"
-hash = "1e4eb66c73069aa3a2e4b52439c6985f4d4e4562b436ff9a4321e59b0443856b"
+hash = "9905f4e11c9d11027a2f23d66b3d0d2bfa5df08c1afce0fe9d6d3ce5b1fbbf37"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/energy.snbt"
 hash = "5370a1ebbe0bdf067e60831f556a2eaa88da1cc2bf7059e0334d262bf8cbe415"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/ev.snbt"
-hash = "0241700a0dcdfda422458e98f52256b9c4a6633ee92e0a76380322f7d4078b16"
+file = "config/ftbquests/quests/chapters/ev_draft.snbt"
+hash = "6826eac585499a5b9ace68fb94d19a7e1a1d79559d8253ad279ea421359a6fe0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/hv_draft.snbt"
@@ -38,7 +38,7 @@ hash = "893e7f1a95ed6ba398ee4b1b7af6a34b50b31d25e8a4392a9f1687870927e864"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/iv.snbt"
-hash = "c7c4978a0dd7d657c26c94065ceec0d7bb84829f8b8d20d723b13a46ff0051de"
+hash = "d14594eaebdc45b65b6f5791633f56b6e70e772dc49f8562fb6ca08a941ad199"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/late.snbt"
@@ -178,11 +178,11 @@ hash = "dadbf21b18c54636de3ed840393b6c5ca05ec286f51a1e80208a80a9b362af1e"
 
 [[files]]
 file = "kubejs/server_scripts/audit/recipe_audit.js"
-hash = "20c0bb986c0726c97c46306e2a997571e48956f1a66856025cc6482bfdfceabe"
+hash = "d99f98d0fe3140be14fc3b2e0d7066d64e05a096edf7a33e07f4aebcd479e134"
 
 [[files]]
 file = "kubejs/server_scripts/eras/ev.js"
-hash = "e12ab9a0277e9eb6293fe2ed4b406487760ce977bf48353167049c220d206eb2"
+hash = "72bd1f926f29be842541388c13650197785991ef6a967c92827e36d44bcd067c"
 
 [[files]]
 file = "kubejs/server_scripts/eras/hv.js"
