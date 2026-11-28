@@ -55,6 +55,6 @@ ServerEvents.recipes(function (event) {
     .duration(400)
     .EUt(7680)
     .scannerResearch(function (builder) {
-      return builder.researchStack('gtceu:iv_energy_input_hatch').EUt(1920)
+      return builder.researchStack(Item.of('gtceu:iv_energy_input_hatch')).EUt(1920).duration(900)
     })
 })
