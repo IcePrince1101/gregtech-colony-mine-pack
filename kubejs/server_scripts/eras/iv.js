@@ -43,7 +43,7 @@ ServerEvents.recipes(function (event) {
   // Катушка и люк IV на 7680 EU. Трансформатора IV нет, ток EV уже есть.
   event.remove({ id: 'gtceu:assembler/voltage_coil_iv' })
   event.recipes.gtceu.assembler('voltage_coil_iv')
-    .itemInputs('gtceu:magnetic_neodymium_rod', '16x gtceu:iridium_fine_wire')
+    .itemInputs('gtceu:magnetic_neodymium_rod', '16x gtceu:fine_iridium_wire')
     .circuit(1)
     .itemOutputs('gtceu:iv_voltage_coil')
     .duration(200)
