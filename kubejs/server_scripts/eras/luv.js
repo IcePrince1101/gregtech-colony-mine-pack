@@ -54,7 +54,5 @@ ServerEvents.recipes(function (event) {
     .itemOutputs('gtceu:luv_energy_input_hatch')
     .duration(400)
     .EUt(7680)
-    .scannerResearch(function (builder) {
-      return builder.researchStack(Item.of('gtceu:iv_energy_input_hatch')).EUt(1920).duration(900)
-    })
+    .scannerResearch(Item.of('gtceu:iv_energy_input_hatch'))
 })

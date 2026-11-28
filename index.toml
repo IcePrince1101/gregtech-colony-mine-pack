@@ -198,7 +198,7 @@ hash = "298cbe45924fa3ad6160fc5e1aa6d9471507a6ab2767e5942310c01c09814a37"
 
 [[files]]
 file = "kubejs/server_scripts/eras/luv.js"
-hash = "bac530e69438b2811f63d3ed4f8ea795f577acf879bd83ad0358dacc6ac0c9a7"
+hash = "f6bf6a76cd1d0b0924563889259acef3771f51c78d88c5a702b424aec5d6ea84"
 
 [[files]]
 file = "kubejs/server_scripts/eras/lv.js"
