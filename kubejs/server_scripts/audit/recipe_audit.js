@@ -179,6 +179,8 @@ ServerEvents.loaded(function (event) {
     'gtceu:electric_blast_furnace/blast_osmiridium_gas': false,
     'gtceu:assembler/voltage_coil_luv': false,
     'gtceu:assembly_line/energy_hatch_luv': false,
+    'gtceu:assembly_line/fusion_reactor_mk1': false,
+    'gtceu:fusion_reactor/arsenic_and_ruthenium_to_darmstadtium_plasma': false,
     'gtceu:extractor/tin_alloy_fluid': false
   }
   let voltageCap = {
@@ -205,6 +207,7 @@ ServerEvents.loaded(function (event) {
     'gtceu:electric_blast_furnace/blast_osmiridium_gas': 7680,
     'gtceu:assembler/voltage_coil_luv': 7680,
     'gtceu:assembly_line/energy_hatch_luv': 7680,
+    'gtceu:assembly_line/fusion_reactor_mk1': 30720,
     'gtceu:extractor/tin_alloy_fluid': 32,
     'gtceu:alloy_smelter/brass_ingot': 32
   }
@@ -451,7 +454,18 @@ ServerEvents.loaded(function (event) {
     'gtceu:zpm_machine_hull',
     'gtceu:europium_ingot',
     'gtceu:yttrium_barium_cuprate_ingot',
-    'gtceu:uv_machine_hull'
+    'gtceu:uv_machine_hull',
+    'gtceu:uhpic_chip',
+    'gtceu:indium_tin_barium_titanium_cuprate_single_wire',
+    'gtceu:superconducting_coil',
+    'gtceu:iv_field_generator',
+    'gtceu:luv_fusion_reactor',
+    'gtceu:neutron_reflector',
+    'gtceu:luv_electric_pump',
+    'gtceu:fusion_casing',
+    'gtceu:ruthenium_ingot',
+    'gtceu:darmstadtium_ingot',
+    'gtceu:yttrium_barium_cuprate_single_cable'
   ]
   if (itemRegistry) {
     let ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')

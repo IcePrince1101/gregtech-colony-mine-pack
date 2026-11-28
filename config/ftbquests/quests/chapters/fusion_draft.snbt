@@ -1,0 +1,388 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "fusion_draft"
+	group: "000000000000309F"
+	icon: "gtceu:luv_fusion_reactor"
+	id: "00000000000041FC"
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"0000000000004920"
+				"0000000000004C20"
+				"0000000000004D01"
+			]
+			description: [
+				"Чип UHPIC. Пластина варится в чистой комнате на 30720 EU/т из пластины HPIC и жидкого наквадаха, резка даёт две штуки."
+				"Контроллер просит 64 чипа."
+			]
+			icon: "gtceu:uhpic_chip"
+			id: "0000000000004E01"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "64 штуки"
+			tasks: [
+				{
+					id: "0000000000004EC1"
+					type: "item"
+					item: "gtceu:uhpic_chip"
+					count: 64L
+				}
+			]
+			title: "Чипы UHPIC"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0000000000004C20"
+				"0000000000004D02"
+			]
+			description: [
+				"Сплав индий-олово-барий-титан-купрат. Домна на 6000 K и 7680 EU/т, катушки наквадаха. Горячий слиток стынет на 30720 EU/т."
+				"Одинарный провод этого сплава сканируют перед контроллером."
+			]
+			icon: "gtceu:indium_tin_barium_titanium_cuprate_ingot"
+			id: "0000000000004E02"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Провод контроллера"
+			tasks: [
+				{
+					id: "0000000000004EC2"
+					type: "item"
+					item: "gtceu:indium_tin_barium_titanium_cuprate_single_wire"
+				}
+			]
+			title: "Провод ITBT"
+			x: 0.0d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"0000000000004C20"
+				"0000000000004D03"
+				"0000000000004E02"
+			]
+			description: [
+				"Сверхпроводящая катушка. Сборщик на 30720 EU/т: двойной провод ITBT, фольга ниобий-титана и жидкий триний."
+			]
+			icon: "gtceu:superconducting_coil"
+			id: "0000000000004E03"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Сердце реактора"
+			tasks: [
+				{
+					id: "0000000000004EC3"
+					type: "item"
+					item: "gtceu:superconducting_coil"
+				}
+			]
+			title: "Сверхпроводящая катушка"
+			x: 0.0d
+			y: 3.2d
+		}
+		{
+			dependencies: [
+				"0000000000004B02"
+				"0000000000004B13"
+			]
+			description: [
+				"Генератор поля IV. Пластины вольфрамостали, пыль пикси, око Края и корпус IV. Контроллер берёт два таких."
+			]
+			icon: "gtceu:iv_field_generator"
+			id: "0000000000004E04"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Два в контроллер"
+			tasks: [
+				{
+					id: "0000000000004EC4"
+					type: "item"
+					item: "gtceu:iv_field_generator"
+				}
+			]
+			title: "Генератор поля"
+			x: 0.0d
+			y: 4.8d
+		}
+		{
+			dependencies: [
+				"0000000000004C06"
+				"0000000000004C20"
+				"0000000000004D07"
+				"0000000000004E01"
+				"0000000000004E03"
+				"0000000000004E04"
+			]
+			description: [
+				"Компьютер термояда MK I. Сборочная линия на 30720 EU/т."
+				"Катушка, четыре мейнфрейма ZPM, двойные пластины наквадаха и осмиридия, два генератора поля, 64 чипа UHPIC и 32 провода ITBT. Припой и жидкий ниобий-титан по 1152 мВ."
+				"Перед сборкой сканер смотрит провод ITBT: 480 EU/т, 1200 тактов."
+			]
+			icon: "gtceu:luv_fusion_reactor"
+			id: "0000000000004E05"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Контроллер"
+			tasks: [
+				{
+					id: "0000000000004EC5"
+					type: "item"
+					item: "gtceu:luv_fusion_reactor"
+				}
+			]
+			title: "Реактор MK I"
+			x: 0.0d
+			y: 6.6d
+		}
+		{
+			dependencies: [
+				"0000000000004C20"
+			]
+			description: [
+				"Нейтронный отражатель. Сборщик на 120 EU/т: пластина руридита, двойные пластины бериллия и карбида вольфрама, жидкий оловянный сплав."
+			]
+			icon: "gtceu:neutron_reflector"
+			id: "0000000000004E10"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Стенка"
+			tasks: [
+				{
+					id: "0000000000004EC6"
+					type: "item"
+					item: "gtceu:neutron_reflector"
+				}
+			]
+			title: "Отражатель"
+			x: -4.6d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0000000000004C40"
+			]
+			description: [
+				"Насос LuV. Сборочная линия на 6000 EU/т после сканирования насоса IV."
+				"Корпус термояда ставит его в стенку."
+			]
+			icon: "gtceu:luv_electric_pump"
+			id: "0000000000004E11"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Линия, 6000 EU/т"
+			tasks: [
+				{
+					id: "0000000000004EC7"
+					type: "item"
+					item: "gtceu:luv_electric_pump"
+				}
+			]
+			title: "Насос LuV"
+			x: -4.6d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"0000000000004C20"
+				"0000000000004C40"
+				"0000000000004D06"
+				"0000000000004E03"
+				"0000000000004E10"
+				"0000000000004E11"
+			]
+			description: [
+				"Корпус термояда. Сборщик в чистой комнате на 30720 EU/т: корпус LuV, сверхпроводящая катушка, отражатель, насос LuV, пластины вольфрамостали и полибензимидазол."
+			]
+			icon: "gtceu:fusion_casing"
+			id: "0000000000004E12"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Чистая комната"
+			tasks: [
+				{
+					id: "0000000000004EC8"
+					type: "item"
+					item: "gtceu:fusion_casing"
+				}
+			]
+			title: "Корпус термояда"
+			x: -4.6d
+			y: 3.2d
+		}
+		{
+			dependencies: [
+				"0000000000004C20"
+			]
+			description: [
+				"Восемь люков энергии LuV. Реактор MK I копит по 10 миллионов EU на каждый люк. Восемь люков дают 80 миллионов EU."
+				"Люк на 4 ампера заряжает быстрее, но запас не увеличивает: считается число люков, не амперы."
+				"Восемь линий по 32768 EU/т наполняют запас примерно за пять минут."
+			]
+			icon: "gtceu:luv_energy_input_hatch"
+			id: "0000000000004E20"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "80 миллионов EU"
+			tasks: [
+				{
+					id: "0000000000004EC9"
+					type: "item"
+					item: "gtceu:luv_energy_input_hatch"
+					count: 8L
+				}
+			]
+			title: "Запас реактора"
+			x: 4.6d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0000000000004C04"
+				"0000000000004C20"
+			]
+			description: [
+				"Рутений. Домна на 2607 K и 1920 EU/т. Горячий слиток стынет на 200 EU/т."
+				"Экстрактор переводит слиток в 144 мВ жидкости. Реактор пьёт эту жидкость."
+			]
+			icon: "gtceu:ruthenium_ingot"
+			id: "0000000000004E30"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Топливо"
+			tasks: [
+				{
+					id: "0000000000004ECA"
+					type: "item"
+					item: "gtceu:ruthenium_ingot"
+				}
+			]
+			title: "Рутений"
+			x: 8.4d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0000000000004C20"
+			]
+			description: [
+				"Газ мышьяка. Экстрактор делает 1000 мВ из пыли на 30 EU/т."
+				"На один такт синтеза нужно 32 мВ газа и 16 мВ рутения."
+			]
+			icon: "gtceu:arsenic_dust"
+			id: "0000000000004E31"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "32 мВ на такт"
+			tasks: [
+				{
+					id: "0000000000004ECB"
+					type: "fluid"
+					fluid: "gtceu:arsenic"
+					amount: 1000L
+				}
+			]
+			title: "Мышьяк"
+			x: 8.4d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"0000000000004E05"
+				"0000000000004E12"
+				"0000000000004E20"
+				"0000000000004E30"
+				"0000000000004E31"
+			]
+			description: [
+				"Первый слиток дармштадтия. Реактор MK I, мышьяк и рутений, работа 30720 EU/т."
+				"Старт забирает 80 миллионов EU из запаса. Плазма выходит по 16 мВ, слиток просит 144 мВ."
+			]
+			icon: "gtceu:darmstadtium_ingot"
+			id: "0000000000004E41"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Первый синтез"
+			tasks: [
+				{
+					id: "0000000000004ECC"
+					type: "item"
+					item: "gtceu:darmstadtium_ingot"
+				}
+			]
+			title: "Дармштадтий"
+			x: 0.0d
+			y: 8.4d
+		}
+		{
+			dependencies: [
+				"0000000000004B06"
+				"0000000000004C20"
+			]
+			description: [
+				"Иттрий-барий-купрат. Домна на 4500 K и 7680 EU/т. Кабель этого сплава стоит в корпусе UV."
+			]
+			icon: "gtceu:yttrium_barium_cuprate_ingot"
+			id: "0000000000004E32"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Кабель UV"
+			tasks: [
+				{
+					id: "0000000000004ECD"
+					type: "item"
+					item: "gtceu:yttrium_barium_cuprate_single_cable"
+				}
+			]
+			title: "Кабель UV"
+			x: 4.6d
+			y: 8.4d
+		}
+		{
+			dependencies: [
+				"0000000000004D06"
+				"0000000000004E32"
+				"0000000000004E41"
+			]
+			description: [
+				"Корпус UV. В его пластинах дармштадтий, который реактор собрал из мышьяка и рутения. Рядом кабель иттрий-барий-купрата и полибензимидазол."
+				"Книга просила довести цех до машины, которая делает металл из плазмы. Эта машина собрана. Дальше цех работает сам."
+			]
+			icon: "gtceu:uv_machine_hull"
+			id: "0000000000004E42"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Финал"
+			tasks: [
+				{
+					id: "0000000000004ECE"
+					type: "item"
+					item: "gtceu:uv_machine_hull"
+				}
+			]
+			title: "Корпус UV"
+			x: 0.0d
+			y: 10.2d
+		}
+	]
+	subtitle: "Восемь люков, первый синтез"
+	title: "10. Термояд"
+}
