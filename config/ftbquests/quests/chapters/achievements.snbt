@@ -583,6 +583,78 @@
 			x: 25.2d
 			y: 3.6d
 		}
+		{
+			description: [
+				"Сдай 8 слитков наквадаха."
+				"Награда: скоро."
+			]
+			icon: "gtceu:naquadah_ingot"
+			id: "0000000000004381"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "ZPM"
+			tasks: [
+				{
+					id: "0000000000004384"
+					consume_items: true
+					type: "item"
+					item: "gtceu:naquadah_ingot"
+					count: 8L
+				}
+			]
+			title: "8 наквадаха"
+			x: 28.8d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Сдай 4 катушки наквадаха."
+				"Награда: скоро."
+			]
+			icon: "gtceu:naquadah_coil_block"
+			id: "0000000000004382"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "ZPM"
+			tasks: [
+				{
+					id: "0000000000004385"
+					consume_items: true
+					type: "item"
+					item: "gtceu:naquadah_coil_block"
+					count: 4L
+				}
+			]
+			title: "4 катушки"
+			x: 28.8d
+			y: 1.8d
+		}
+		{
+			description: [
+				"Сдай 4 корпуса ZPM."
+				"Награда: скоро."
+			]
+			icon: "gtceu:zpm_machine_hull"
+			id: "0000000000004383"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "ZPM"
+			tasks: [
+				{
+					id: "0000000000004386"
+					consume_items: true
+					type: "item"
+					item: "gtceu:zpm_machine_hull"
+					count: 4L
+				}
+			]
+			title: "4 корпуса ZPM"
+			x: 28.8d
+			y: 3.6d
+		}
 	]
 	subtitle: "Награда: скоро."
 	title: "Достижения"

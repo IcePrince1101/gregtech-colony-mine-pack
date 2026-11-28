@@ -1,0 +1,330 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "late_draft"
+	group: "000000000000309F"
+	icon: "gtceu:zpm_machine_hull"
+	id: "00000000000041FB"
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"0000000000004C04"
+				"0000000000004C20"
+			]
+			description: [
+				"Наквадах. Домна на 5000 K и 7680 EU/т, катушки HSS-G. Горячий слиток стынет на 150 EU/т."
+			]
+			icon: "gtceu:naquadah_ingot"
+			id: "0000000000004D01"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Руда конца"
+			tasks: [
+				{
+					id: "0000000000004DC1"
+					type: "item"
+					item: "gtceu:naquadah_ingot"
+				}
+			]
+			title: "Наквадах"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0000000000004C20"
+				"0000000000004D01"
+			]
+			description: [
+				"Катушка наквадаха. Сборщик на 30720 EU/т. Греет печь до 7200 K."
+			]
+			icon: "gtceu:naquadah_coil_block"
+			id: "0000000000004D02"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "7200 K"
+			tasks: [
+				{
+					id: "0000000000004DC2"
+					type: "item"
+					item: "gtceu:naquadah_coil_block"
+				}
+			]
+			title: "Катушка наквадаха"
+			x: 0.0d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"0000000000004C20"
+				"0000000000004D02"
+			]
+			description: [
+				"Триний. Домна на 7200 K и 30720 EU/т. Горячий слиток стынет на 300 EU/т."
+				"Входит в сплав наквадаха."
+			]
+			icon: "gtceu:trinium_ingot"
+			id: "0000000000004D03"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "К сплаву"
+			tasks: [
+				{
+					id: "0000000000004DC3"
+					type: "item"
+					item: "gtceu:trinium_ingot"
+				}
+			]
+			title: "Триний"
+			x: 4.6d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0000000000004C06"
+				"0000000000004C20"
+				"0000000000004D02"
+				"0000000000004D03"
+			]
+			description: [
+				"Сплав наквадаха. Домна на 7200 K и 30720 EU/т: наквадах, осмиридий и триний."
+				"Из него корпус ZPM."
+			]
+			icon: "gtceu:naquadah_alloy_ingot"
+			id: "0000000000004D04"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Металл корпуса"
+			tasks: [
+				{
+					id: "0000000000004DC4"
+					type: "item"
+					item: "gtceu:naquadah_alloy_ingot"
+				}
+			]
+			title: "Сплав наквадаха"
+			x: 4.6d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"0000000000004B06"
+				"0000000000004C20"
+			]
+			description: [
+				"Ванадий-галлий. Домна на 4500 K и 1920 EU/т, катушки RTM."
+				"Одиночный кабель держит линию ZPM, 131072 EU/т."
+			]
+			icon: "gtceu:vanadium_gallium_single_cable"
+			id: "0000000000004D05"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Кабель ZPM"
+			tasks: [
+				{
+					id: "0000000000004DC5"
+					type: "item"
+					item: "gtceu:vanadium_gallium_ingot"
+				}
+				{
+					id: "0000000000004DC6"
+					type: "item"
+					item: "gtceu:vanadium_gallium_single_cable"
+				}
+			]
+			title: "Ванадий-галлий"
+			x: -4.6d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0000000000004B20"
+			]
+			description: [
+				"Полибензимидазол. Химреактор на 7680 EU/т даёт жидкость, из неё пластина."
+				"Корпус ZPM просит эту жидкость."
+			]
+			icon: "gtceu:polybenzimidazole_plate"
+			id: "0000000000004D06"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Пластик корпуса"
+			tasks: [
+				{
+					id: "0000000000004DC7"
+					type: "item"
+					item: "gtceu:polybenzimidazole_plate"
+				}
+			]
+			title: "Полибензимидазол"
+			x: -4.6d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"0000000000004920"
+				"0000000000004C20"
+			]
+			description: [
+				"Квантовый мейнфрейм, схема ZPM. Собирается в чистой комнате на 7680 EU/т."
+			]
+			icon: "gtceu:quantum_processor_mainframe"
+			id: "0000000000004D07"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Схема ZPM"
+			tasks: [
+				{
+					id: "0000000000004DC8"
+					type: "item"
+					item: "gtceu:quantum_processor_mainframe"
+				}
+			]
+			title: "Мейнфрейм ZPM"
+			x: 8.4d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0000000000004D04"
+				"0000000000004D05"
+				"0000000000004D06"
+				"0000000000004D07"
+			]
+			description: [
+				"Корпус ZPM. Пластины сплава наквадаха, кабель ванадий-галлия и полибензимидазол. Сборщик на 16 EU/т."
+				"Сеть этой эпохи держит 131072 EU/т."
+			]
+			icon: "gtceu:zpm_machine_hull"
+			id: "0000000000004D40"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Ключ эпохи"
+			tasks: [
+				{
+					id: "0000000000004DC9"
+					type: "item"
+					item: "gtceu:zpm_machine_hull"
+				}
+			]
+			title: "Корпус ZPM"
+			x: 0.0d
+			y: 4.8d
+		}
+		{
+			dependencies: [
+				"0000000000004D02"
+				"0000000000004C20"
+			]
+			description: [
+				"Европий. Домна на 6000 K и 7680 EU/т, катушки наквадаха. Горячий слиток стынет на 480 EU/т."
+			]
+			icon: "gtceu:europium_ingot"
+			id: "0000000000004D30"
+			optional: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "К UV"
+			tasks: [
+				{
+					id: "0000000000004DCA"
+					type: "item"
+					item: "gtceu:europium_ingot"
+				}
+			]
+			title: "Европий"
+			x: 4.6d
+			y: 3.2d
+		}
+		{
+			dependencies: [
+				"0000000000004B06"
+				"0000000000004C20"
+			]
+			description: [
+				"Иттрий-барий-купрат. Домна на 4500 K и 7680 EU/т. Кабель этого сплава держит линию UV."
+			]
+			icon: "gtceu:yttrium_barium_cuprate_ingot"
+			id: "0000000000004D31"
+			optional: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Кабель UV"
+			tasks: [
+				{
+					id: "0000000000004DCB"
+					type: "item"
+					item: "gtceu:yttrium_barium_cuprate_ingot"
+				}
+			]
+			title: "Иттрий-барий-купрат"
+			x: -4.6d
+			y: 3.2d
+		}
+		{
+			dependencies: [
+				"0000000000004D31"
+				"0000000000004D40"
+			]
+			description: [
+				"Корпус UV. Дармштадтий для него даёт термояд: мышьяк и рутений, 30720 EU/т и 200 миллионов EU на запуск."
+				"Пластины дармштадтия, кабель иттрий-барий-купрата и полибензимидазол. Это последняя ступень, которая есть в сборке."
+			]
+			icon: "gtceu:uv_machine_hull"
+			id: "0000000000004D32"
+			optional: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Последний корпус"
+			tasks: [
+				{
+					id: "0000000000004DCC"
+					type: "item"
+					item: "gtceu:uv_machine_hull"
+				}
+			]
+			title: "Корпус UV"
+			x: 0.0d
+			y: 6.6d
+		}
+		{
+			dependencies: [
+				"0000000000004D40"
+			]
+			description: [
+				"Ступени выше UV в сборке не стоят. Книга здесь заканчивается."
+			]
+			icon: "gtceu:zpm_machine_hull"
+			id: "0000000000004D33"
+			optional: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Конец таблицы"
+			tasks: [
+				{
+					id: "0000000000004DCD"
+					type: "checkmark"
+				}
+			]
+			title: "Дальше UV"
+			x: 0.0d
+			y: 8.2d
+		}
+	]
+	subtitle: "ZPM на токе LuV"
+	title: "9. ZPM и UV"
+}
