@@ -439,6 +439,78 @@
 			x: 18.0d
 			y: 3.6d
 		}
+		{
+			description: [
+				"Сдай 16 слитков иридия."
+				"Награда: скоро."
+			]
+			icon: "gtceu:iridium_ingot"
+			id: "0000000000004361"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "Безумное напряжение"
+			tasks: [
+				{
+					id: "0000000000004364"
+					consume_items: true
+					type: "item"
+					item: "gtceu:iridium_ingot"
+					count: 16L
+				}
+			]
+			title: "16 иридия"
+			x: 21.6d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Сдай 8 мейнфреймов IV."
+				"Награда: скоро."
+			]
+			icon: "gtceu:micro_processor_mainframe"
+			id: "0000000000004362"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "Безумное напряжение"
+			tasks: [
+				{
+					id: "0000000000004365"
+					consume_items: true
+					type: "item"
+					item: "gtceu:micro_processor_mainframe"
+					count: 8L
+				}
+			]
+			title: "8 мейнфреймов"
+			x: 21.6d
+			y: 1.8d
+		}
+		{
+			description: [
+				"Сдай 4 сборочные линии."
+				"Награда: скоро."
+			]
+			icon: "gtceu:assembly_line"
+			id: "0000000000004363"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "Безумное напряжение"
+			tasks: [
+				{
+					id: "0000000000004366"
+					consume_items: true
+					type: "item"
+					item: "gtceu:assembly_line"
+					count: 4L
+				}
+			]
+			title: "4 линии"
+			x: 21.6d
+			y: 3.6d
+		}
 	]
 	subtitle: "Награда: скоро."
 	title: "Достижения"

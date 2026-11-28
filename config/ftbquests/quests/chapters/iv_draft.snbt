@@ -1,0 +1,517 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "iv_draft"
+	group: "000000000000309F"
+	icon: "gtceu:assembly_line"
+	id: "00000000000041F9"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"0000000000004A23"
+			]
+			description: [
+				"Пластина политетрафторэтилена. Тетрафторэтилен гонится в химреакторе на 240 EU/т, сам пластик на 30 EU/т."
+				"Корпус IV без этой пластины не складывается."
+			]
+			icon: "gtceu:polytetrafluoroethylene_plate"
+			id: "0000000000004B01"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Пластик корпуса"
+			tasks: [
+				{
+					id: "0000000000004BC1"
+					type: "item"
+					item: "gtceu:polytetrafluoroethylene_plate"
+				}
+			]
+			title: "Фторопласт"
+			x: 4.6d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0000000000004A21"
+				"0000000000004A40"
+				"0000000000004B01"
+			]
+			description: [
+				"Корпус IV. Пластины фторопласта и вольфрамостали, платиновый кабель и корпус из пластин вольфрамостали."
+			]
+			icon: "gtceu:iv_machine_hull"
+			id: "0000000000004B02"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "8192 EU/т"
+			tasks: [
+				{
+					id: "0000000000004BC2"
+					type: "item"
+					item: "gtceu:iv_machine_hull"
+				}
+			]
+			title: "Корпус IV"
+			x: 0.0d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"0000000000004920"
+			]
+			description: [
+				"Микропроцессорный мейнфрейм, схема IV. Собирается в чистой комнате на 480 EU/т из компьютера EV и алюминиевой рамы."
+			]
+			icon: "gtceu:micro_processor_mainframe"
+			id: "0000000000004B03"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Схема IV"
+			tasks: [
+				{
+					id: "0000000000004BC3"
+					type: "item"
+					item: "gtceu:micro_processor_mainframe"
+				}
+			]
+			title: "Мейнфрейм IV"
+			x: 8.4d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0000000000004B02"
+			]
+			description: [
+				"Мотор IV. Двойной вольфрамовый кабель, двойной провод графена, стержень вольфрамостали и магнитный неодим."
+				"Собирается на верстаке."
+			]
+			icon: "gtceu:iv_electric_motor"
+			id: "0000000000004B04"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Привод"
+			tasks: [
+				{
+					id: "0000000000004BC4"
+					type: "item"
+					item: "gtceu:iv_electric_motor"
+				}
+			]
+			title: "Мотор IV"
+			x: 0.0d
+			y: 3.2d
+		}
+		{
+			dependencies: [
+				"0000000000004A03"
+				"0000000000004A23"
+			]
+			description: [
+				"Сплав RTM. Домна на 3000 K и 1920 EU/т, катушки нихрома. Горячий слиток стынет на 480 EU/т."
+			]
+			icon: "gtceu:rtm_alloy_ingot"
+			id: "0000000000004B05"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "К катушкам 4500 K"
+			tasks: [
+				{
+					id: "0000000000004BC5"
+					type: "item"
+					item: "gtceu:rtm_alloy_ingot"
+				}
+			]
+			title: "Сплав RTM"
+			x: 4.6d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"0000000000004B05"
+			]
+			description: [
+				"Катушка сплава RTM. Сборщик на 1920 EU/т. Греет печь до 4500 K."
+			]
+			icon: "gtceu:rtm_alloy_coil_block"
+			id: "0000000000004B06"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "4500 K"
+			tasks: [
+				{
+					id: "0000000000004BC6"
+					type: "item"
+					item: "gtceu:rtm_alloy_coil_block"
+				}
+			]
+			title: "Катушка RTM"
+			x: 4.6d
+			y: 3.2d
+		}
+		{
+			dependencies: [
+				"0000000000004B06"
+			]
+			description: [
+				"Слиток иридия. Домна на 4500 K и 1920 EU/т. Горячий слиток стынет на 250 EU/т."
+				"Стержни иридия стоят в сенсоре и эмиттере IV."
+			]
+			icon: "gtceu:iridium_ingot"
+			id: "0000000000004B07"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Металл сенсора"
+			tasks: [
+				{
+					id: "0000000000004BC7"
+					type: "item"
+					item: "gtceu:iridium_ingot"
+				}
+			]
+			title: "Иридий"
+			x: 4.6d
+			y: 4.8d
+		}
+		{
+			dependencies: [
+				"0000000000004A23"
+			]
+			description: [
+				"Квантовая звезда. Звезда Незера купается в радоне на 480 EU/т."
+				"Она стоит в сенсоре и эмиттере IV."
+			]
+			icon: "gtceu:quantum_star"
+			id: "0000000000004B08"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Линза сенсора"
+			tasks: [
+				{
+					id: "0000000000004BC8"
+					type: "item"
+					item: "gtceu:quantum_star"
+				}
+			]
+			title: "Квантовая звезда"
+			x: 8.4d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"0000000000004B03"
+				"0000000000004B07"
+				"0000000000004B08"
+			]
+			description: [
+				"Сенсор и эмиттер IV. Пластины вольфрамостали, стержень иридия, квантовая звезда и мейнфрейм."
+				"Собираются на верстаке."
+			]
+			icon: "gtceu:iv_sensor"
+			id: "0000000000004B09"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Глаза линии"
+			tasks: [
+				{
+					id: "0000000000004BC9"
+					type: "item"
+					item: "gtceu:iv_sensor"
+				}
+				{
+					id: "0000000000004BCA"
+					type: "item"
+					item: "gtceu:iv_emitter"
+				}
+			]
+			title: "Сенсор и эмиттер"
+			x: 0.0d
+			y: 4.8d
+		}
+		{
+			dependencies: [
+				"0000000000004A20"
+				"0000000000004B06"
+			]
+			description: [
+				"Чип HPIC. Пластина варится из пластины PIC и ванадий-галлия в чистой комнате на 1920 EU/т, затем режется там же."
+				"Ванадий-галлий плавится на 4500 K и 1920 EU/т."
+			]
+			icon: "gtceu:hpic_chip"
+			id: "0000000000004B10"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Чип корпуса"
+			tasks: [
+				{
+					id: "0000000000004BCB"
+					type: "item"
+					item: "gtceu:hpic_chip"
+				}
+			]
+			title: "Чип HPIC"
+			x: 8.4d
+			y: 3.2d
+		}
+		{
+			dependencies: [
+				"0000000000004A23"
+			]
+			description: [
+				"Решётка линии. Железные прутья, стальная рама, стальной ротор и мотор MV."
+			]
+			icon: "gtceu:assembly_line_grating"
+			id: "0000000000004B11"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Стенка"
+			tasks: [
+				{
+					id: "0000000000004BCC"
+					type: "item"
+					item: "gtceu:assembly_line_grating"
+				}
+			]
+			title: "Решётка линии"
+			x: -4.6d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0000000000004A40"
+				"0000000000004B04"
+				"0000000000004B09"
+				"0000000000004B10"
+			]
+			description: [
+				"Корпус управления. Мейнфрейм сюда не кладётся: в рецепте схема EV, чип HPIC, сенсор, эмиттер, мотор IV и рама вольфрамостали."
+			]
+			icon: "gtceu:assembly_line_unit"
+			id: "0000000000004B12"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Мозг линии"
+			tasks: [
+				{
+					id: "0000000000004BCD"
+					type: "item"
+					item: "gtceu:assembly_line_unit"
+				}
+			]
+			title: "Корпус управления"
+			x: 0.0d
+			y: 6.4d
+		}
+		{
+			dependencies: [
+				"0000000000004A23"
+			]
+			description: [
+				"Дух Гайи. Его даёт страж Гайи. Сборочная линия ставит его в центр рецепта."
+			]
+			icon: "botania:life_essence"
+			id: "0000000000004B13"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Botania"
+			tasks: [
+				{
+					id: "0000000000004BCE"
+					type: "item"
+					item: "botania:life_essence"
+				}
+			]
+			title: "Дух Гайи"
+			x: -4.6d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"0000000000004523"
+				"0000000000004B11"
+				"0000000000004B12"
+				"0000000000004B13"
+			]
+			description: [
+				"Сборочная линия. Решётка, корпус управления, прецизионный механизм и дух Гайи."
+				"С этой линии начинаются детали LuV."
+			]
+			icon: "gtceu:assembly_line"
+			id: "0000000000004B40"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "0000000000004BF1"
+					stage: "era_iv"
+					team_reward: false
+					type: "gamestage"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Ключ эпохи"
+			tasks: [
+				{
+					id: "0000000000004BCF"
+					type: "item"
+					item: "gtceu:assembly_line"
+				}
+			]
+			title: "Сборочная линия"
+			x: 0.0d
+			y: 8.2d
+		}
+		{
+			dependencies: [
+				"0000000000004A23"
+				"0000000000004B02"
+				"0000000000004B07"
+				"0000000000004B10"
+			]
+			description: [
+				"Катушка IV и люк энергии. Оба рецепта на 1920 EU/т, их кормит люк EV."
+				"Катушка просит тонкую иридиевую проволоку. Люк берёт корпус, платиновый кабель, два чипа HPIC и натрий-калий."
+			]
+			icon: "gtceu:iv_energy_input_hatch"
+			id: "0000000000004B20"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Ввод 8192 EU/т"
+			tasks: [
+				{
+					id: "0000000000004BD0"
+					type: "item"
+					item: "gtceu:iv_voltage_coil"
+				}
+				{
+					id: "0000000000004BD1"
+					type: "item"
+					item: "gtceu:iv_energy_input_hatch"
+				}
+			]
+			title: "Люк энергии IV"
+			x: -4.6d
+			y: 8.2d
+		}
+		{
+			dependencies: [
+				"0000000000004B02"
+				"0000000000004B13"
+			]
+			description: [
+				"Генератор поля IV. Пластины вольфрамостали, пыль пикси, око Края и корпус IV."
+			]
+			icon: "gtceu:iv_field_generator"
+			id: "0000000000004B30"
+			optional: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Поле"
+			tasks: [
+				{
+					id: "0000000000004BD2"
+					type: "item"
+					item: "gtceu:iv_field_generator"
+				}
+			]
+			title: "Генератор поля"
+			x: -4.6d
+			y: 3.2d
+		}
+		{
+			dependencies: [
+				"000000000000308B"
+				"0000000000004B40"
+			]
+			description: [
+				"Глаза Края разбросаны по структурам и открывают портал только набором. До безумной эпохи сундуки эти глаза не оставляют."
+			]
+			icon: "endrem:witch_eye"
+			id: "000000000000308D"
+			optional: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "End Remastered"
+			tasks: [
+				{
+					id: "000000000000308E"
+					type: "item"
+					item: "endrem:witch_eye"
+				}
+			]
+			title: "Глаз ведьмы"
+			x: 4.6d
+			y: 6.4d
+		}
+		{
+			dependencies: [
+				"000000000000308D"
+			]
+			description: [
+				"Рог падает со старших боссов Катаклизма. Пока нет отметки IV, удар по Игнису, Левиафану, Предвестнику, Сцилле, Древнему останку, Маледиктусу, Адскому чудовищу и Стражу Края не проходит."
+			]
+			icon: "cataclysm:monstrous_horn"
+			id: "000000000000308F"
+			optional: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Катаклизм"
+			tasks: [
+				{
+					id: "0000000000003090"
+					type: "item"
+					item: "cataclysm:monstrous_horn"
+				}
+			]
+			title: "Чудовищный рог"
+			x: 4.6d
+			y: 8.2d
+		}
+		{
+			dependencies: [
+				"000000000000308F"
+			]
+			description: [
+				"Игнитий, слиток с вершины Катаклизма. Он живёт в своей броне и оружии и не заменяет корпус следующей эпохи."
+			]
+			icon: "cataclysm:ignitium_ingot"
+			id: "0000000000003091"
+			optional: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Материал после босса"
+			tasks: [
+				{
+					id: "0000000000003092"
+					type: "item"
+					item: "cataclysm:ignitium_ingot"
+				}
+			]
+			title: "Игнитий"
+			x: 4.6d
+			y: 9.8d
+		}
+	]
+	subtitle: "Четыре ветки к сборочной линии"
+	title: "7. IV"
+}

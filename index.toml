@@ -10,7 +10,7 @@ hash = "7d3c49d7e7e727780c29a20201b7dd4696c8948def989a1fe9095bc342b90557"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/achievements.snbt"
-hash = "8dadbbfc70c838bbaa7c639f1964ddd5341a131bbad7ae4c87525a8c3602af16"
+hash = "72c02dc9614e9d199f2aa72ac86d5d6debc3a24e8d8deaf67a6334f11f741a06"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bronze_draft.snbt"
@@ -22,7 +22,7 @@ hash = "b375bede0a95e32c4fe5ae5c6c4bc3032f548dbda07952549ec76a95e7d8f2df"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeons.snbt"
-hash = "9905f4e11c9d11027a2f23d66b3d0d2bfa5df08c1afce0fe9d6d3ce5b1fbbf37"
+hash = "825c0251f9e82f022411e5ba737665495633b0f47f2e35479d66a60f8c2db0e5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/energy.snbt"
@@ -37,12 +37,12 @@ file = "config/ftbquests/quests/chapters/hv_draft.snbt"
 hash = "893e7f1a95ed6ba398ee4b1b7af6a34b50b31d25e8a4392a9f1687870927e864"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/iv.snbt"
-hash = "d14594eaebdc45b65b6f5791633f56b6e70e772dc49f8562fb6ca08a941ad199"
+file = "config/ftbquests/quests/chapters/iv_draft.snbt"
+hash = "81b5c30d977aaa2d2f5327b53bfc22d9b28da0019acf208637d45ccaa95f7081"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/late.snbt"
-hash = "ad2c0ed43c96ee437f3fbebccdfa3c52bb3d3c796701045aee4d7674d96e5b08"
+hash = "dfcee63f591ed9598f30bcb2c966656cad54216e4b243322b69172e27eafd72c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/lv_draft.snbt"
@@ -178,7 +178,7 @@ hash = "dadbf21b18c54636de3ed840393b6c5ca05ec286f51a1e80208a80a9b362af1e"
 
 [[files]]
 file = "kubejs/server_scripts/audit/recipe_audit.js"
-hash = "d99f98d0fe3140be14fc3b2e0d7066d64e05a096edf7a33e07f4aebcd479e134"
+hash = "ce5902a805dbe64073b195f1aa06abf54dc660f41d78292fcc76167fe3c208b8"
 
 [[files]]
 file = "kubejs/server_scripts/eras/ev.js"
@@ -190,7 +190,7 @@ hash = "d75e400c63ae7addf92f6a0cd704c0cc247bd340c210b0e953eed88c3eef9cdc"
 
 [[files]]
 file = "kubejs/server_scripts/eras/iv.js"
-hash = "e9d45381a849b61e5cb9bbb34eeb77ad3ca1c07216303028f26740055f18246c"
+hash = "4e8a7cdccca5bf7ae32939a34e9176c8cc46b00d4ae28a040fc7874609a18b45"
 
 [[files]]
 file = "kubejs/server_scripts/eras/lv.js"
