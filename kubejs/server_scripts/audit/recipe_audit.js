@@ -173,6 +173,12 @@ ServerEvents.loaded(function (event) {
     'gtceu:cutter/cut_hpic': false,
     'gtceu:assembler/voltage_coil_iv': false,
     'gtceu:assembler/energy_hatch_iv': false,
+    'gtceu:electric_blast_furnace/blast_osmium': false,
+    'gtceu:electric_blast_furnace/blast_osmium_gas': false,
+    'gtceu:electric_blast_furnace/blast_osmiridium': false,
+    'gtceu:electric_blast_furnace/blast_osmiridium_gas': false,
+    'gtceu:assembler/voltage_coil_luv': false,
+    'gtceu:assembly_line/energy_hatch_luv': false,
     'gtceu:extractor/tin_alloy_fluid': false
   }
   let voltageCap = {
@@ -193,6 +199,12 @@ ServerEvents.loaded(function (event) {
     'gtceu:cutter/cut_hpic': 1920,
     'gtceu:assembler/voltage_coil_iv': 1920,
     'gtceu:assembler/energy_hatch_iv': 1920,
+    'gtceu:electric_blast_furnace/blast_osmium': 7680,
+    'gtceu:electric_blast_furnace/blast_osmium_gas': 7680,
+    'gtceu:electric_blast_furnace/blast_osmiridium': 7680,
+    'gtceu:electric_blast_furnace/blast_osmiridium_gas': 7680,
+    'gtceu:assembler/voltage_coil_luv': 7680,
+    'gtceu:assembly_line/energy_hatch_luv': 7680,
     'gtceu:extractor/tin_alloy_fluid': 32,
     'gtceu:alloy_smelter/brass_ingot': 32
   }
@@ -416,7 +428,18 @@ ServerEvents.loaded(function (event) {
     'gtceu:iv_field_generator',
     'endrem:witch_eye',
     'cataclysm:monstrous_horn',
-    'cataclysm:ignitium_ingot'
+    'cataclysm:ignitium_ingot',
+    'gtceu:rhodium_plated_palladium_ingot',
+    'gtceu:niobium_titanium_ingot',
+    'gtceu:niobium_titanium_single_cable',
+    'gtceu:nano_processor_mainframe',
+    'gtceu:hssg_coil_block',
+    'gtceu:osmium_ingot',
+    'gtceu:osmiridium_ingot',
+    'gtceu:luv_voltage_coil',
+    'gtceu:luv_machine_hull',
+    'gtceu:luv_electric_motor',
+    'gtceu:luv_energy_input_hatch'
   ]
   if (itemRegistry) {
     let ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')

@@ -511,6 +511,78 @@
 			x: 21.6d
 			y: 3.6d
 		}
+		{
+			description: [
+				"Сдай 16 слитков родий-палладия."
+				"Награда: скоро."
+			]
+			icon: "gtceu:rhodium_plated_palladium_ingot"
+			id: "0000000000004371"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "LuV"
+			tasks: [
+				{
+					id: "0000000000004374"
+					consume_items: true
+					type: "item"
+					item: "gtceu:rhodium_plated_palladium_ingot"
+					count: 16L
+				}
+			]
+			title: "16 родий-палладия"
+			x: 25.2d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Сдай 4 корпуса LuV."
+				"Награда: скоро."
+			]
+			icon: "gtceu:luv_machine_hull"
+			id: "0000000000004372"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "LuV"
+			tasks: [
+				{
+					id: "0000000000004375"
+					consume_items: true
+					type: "item"
+					item: "gtceu:luv_machine_hull"
+					count: 4L
+				}
+			]
+			title: "4 корпуса LuV"
+			x: 25.2d
+			y: 1.8d
+		}
+		{
+			description: [
+				"Сдай 4 мотора LuV."
+				"Награда: скоро."
+			]
+			icon: "gtceu:luv_electric_motor"
+			id: "0000000000004373"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "LuV"
+			tasks: [
+				{
+					id: "0000000000004376"
+					consume_items: true
+					type: "item"
+					item: "gtceu:luv_electric_motor"
+					count: 4L
+				}
+			]
+			title: "4 мотора LuV"
+			x: 25.2d
+			y: 3.6d
+		}
 	]
 	subtitle: "Награда: скоро."
 	title: "Достижения"

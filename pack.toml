@@ -1,13 +1,13 @@
 name = "GregTech Colony"
 author = "IcePrince1101"
-version = "0.7.3-draft"
+version = "0.7.4-draft"
 description = "GregTech Colony: GregTech CEu Modern, Create, колонии и приключения для небольшой компании. Minecraft 1.20.1, Forge."
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "0f2827190d47329c79526dd5245672ce7129049d24153a661c9e979bbe3b2d76"
+hash = "7af59ff1d3208891c27139920ea4fbe1532fbf0dedfa94f6270e5bd66a552424"
 
 [versions]
 forge = "47.4.29"
