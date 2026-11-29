@@ -10,7 +10,7 @@ hash = "7d3c49d7e7e727780c29a20201b7dd4696c8948def989a1fe9095bc342b90557"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/achievements.snbt"
-hash = "72c02dc9614e9d199f2aa72ac86d5d6debc3a24e8d8deaf67a6334f11f741a06"
+hash = "124ede2c0d5f23eb8faa4bd1546d08539b62c78770eefee7fb621d8d9a2a1995"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bronze_draft.snbt"
@@ -42,7 +42,11 @@ hash = "81b5c30d977aaa2d2f5327b53bfc22d9b28da0019acf208637d45ccaa95f7081"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/late.snbt"
-hash = "dfcee63f591ed9598f30bcb2c966656cad54216e4b243322b69172e27eafd72c"
+hash = "422286e33dc5b7fa4534e655587d350fbe9b70b071989a673f356360e5b95bbb"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/luv_draft.snbt"
+hash = "c997d9dd992f6e3fcb0477011da38c5e94dd38956fc3b0df28ba6bdad23bfcff"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/lv_draft.snbt"
@@ -178,7 +182,7 @@ hash = "dadbf21b18c54636de3ed840393b6c5ca05ec286f51a1e80208a80a9b362af1e"
 
 [[files]]
 file = "kubejs/server_scripts/audit/recipe_audit.js"
-hash = "ce5902a805dbe64073b195f1aa06abf54dc660f41d78292fcc76167fe3c208b8"
+hash = "6e2c41ef2cdf80f52f443adc61649d8b38c2785014554881487379b04e0bf0a2"
 
 [[files]]
 file = "kubejs/server_scripts/eras/ev.js"
@@ -191,6 +195,10 @@ hash = "d75e400c63ae7addf92f6a0cd704c0cc247bd340c210b0e953eed88c3eef9cdc"
 [[files]]
 file = "kubejs/server_scripts/eras/iv.js"
 hash = "298cbe45924fa3ad6160fc5e1aa6d9471507a6ab2767e5942310c01c09814a37"
+
+[[files]]
+file = "kubejs/server_scripts/eras/luv.js"
+hash = "f6bf6a76cd1d0b0924563889259acef3771f51c78d88c5a702b424aec5d6ea84"
 
 [[files]]
 file = "kubejs/server_scripts/eras/lv.js"

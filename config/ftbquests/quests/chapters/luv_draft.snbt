@@ -1,0 +1,265 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "luv_draft"
+	group: "000000000000309F"
+	icon: "gtceu:luv_machine_hull"
+	id: "00000000000041FA"
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"0000000000004B06"
+				"0000000000004B20"
+			]
+			description: [
+				"Родий-палладий. Домна на 4500 K и 7680 EU/т, катушки RTM. Горячий слиток стынет на 300 EU/т."
+				"Из него корпус LuV."
+			]
+			icon: "gtceu:rhodium_plated_palladium_ingot"
+			id: "0000000000004C01"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Металл корпуса"
+			tasks: [
+				{
+					id: "0000000000004CC1"
+					type: "item"
+					item: "gtceu:rhodium_plated_palladium_ingot"
+				}
+			]
+			title: "Родий-палладий"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0000000000004B06"
+			]
+			description: [
+				"Ниобий-титан. Домна на 4500 K и 480 EU/т. Горячий слиток стынет на 200 EU/т."
+				"Одиночный кабель этого сплава держит линию LuV, 32768 EU/т."
+			]
+			icon: "gtceu:niobium_titanium_single_cable"
+			id: "0000000000004C02"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Кабель эпохи"
+			tasks: [
+				{
+					id: "0000000000004CC2"
+					type: "item"
+					item: "gtceu:niobium_titanium_ingot"
+				}
+				{
+					id: "0000000000004CC3"
+					type: "item"
+					item: "gtceu:niobium_titanium_single_cable"
+				}
+			]
+			title: "Ниобий-титан"
+			x: -4.6d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0000000000004920"
+			]
+			description: [
+				"Нанопроцессорный мейнфрейм, схема LuV. Собирается в чистой комнате на 1920 EU/т."
+			]
+			icon: "gtceu:nano_processor_mainframe"
+			id: "0000000000004C03"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Схема LuV"
+			tasks: [
+				{
+					id: "0000000000004CC4"
+					type: "item"
+					item: "gtceu:nano_processor_mainframe"
+				}
+			]
+			title: "Мейнфрейм LuV"
+			x: 4.6d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0000000000004B06"
+				"0000000000004B20"
+			]
+			description: [
+				"Катушка HSS-G. Сплав плавится на 4200 K и 1920 EU/т, катушка собирается на 7680 EU/т."
+				"Греет печь до 5400 K. Этого хватает на самарий."
+			]
+			icon: "gtceu:hssg_coil_block"
+			id: "0000000000004C04"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "5400 K"
+			tasks: [
+				{
+					id: "0000000000004CC5"
+					type: "item"
+					item: "gtceu:hssg_coil_block"
+				}
+			]
+			title: "Катушка HSS-G"
+			x: 4.6d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"0000000000004B06"
+				"0000000000004B20"
+			]
+			description: [
+				"Осмий. Домна на 4500 K и 7680 EU/т. Горячий слиток стынет на 300 EU/т."
+				"Он нужен осмиридию и стали HSS-S."
+			]
+			icon: "gtceu:osmium_ingot"
+			id: "0000000000004C05"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Платиновая группа"
+			tasks: [
+				{
+					id: "0000000000004CC6"
+					type: "item"
+					item: "gtceu:osmium_ingot"
+				}
+			]
+			title: "Осмий"
+			x: -4.6d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"0000000000004C05"
+			]
+			description: [
+				"Осмиридий. Домна на 4500 K и 7680 EU/т. Тонкая проволока идёт в катушку LuV."
+			]
+			icon: "gtceu:osmiridium_ingot"
+			id: "0000000000004C06"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Провод катушки"
+			tasks: [
+				{
+					id: "0000000000004CC7"
+					type: "item"
+					item: "gtceu:osmiridium_ingot"
+				}
+			]
+			title: "Осмиридий"
+			x: -4.6d
+			y: 3.2d
+		}
+		{
+			dependencies: [
+				"0000000000004C04"
+				"0000000000004C06"
+			]
+			description: [
+				"Катушка LuV. Сборщик на 7680 EU/т: магнитный самарий и тонкая осмиридиевая проволока."
+				"Самарий плавится на 5400 K и 1920 EU/т, на катушках HSS-G."
+			]
+			icon: "gtceu:luv_voltage_coil"
+			id: "0000000000004C07"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Для люка"
+			tasks: [
+				{
+					id: "0000000000004CC8"
+					type: "item"
+					item: "gtceu:luv_voltage_coil"
+				}
+			]
+			title: "Катушка LuV"
+			x: 0.0d
+			y: 3.2d
+		}
+		{
+			dependencies: [
+				"0000000000004B40"
+				"0000000000004C01"
+				"0000000000004C02"
+				"0000000000004C04"
+				"0000000000004C05"
+			]
+			description: [
+				"Корпус LuV и мотор LuV. Корпус: пластины родий-палладия, кабель ниобий-титана и фторопласт, сборщик на 16 EU/т."
+				"Мотор собирает сборочная линия на 6000 EU/т из HSS-S, руридия, самария и ниобий-титана. Перед этим сканер изучает мотор IV."
+			]
+			icon: "gtceu:luv_machine_hull"
+			id: "0000000000004C40"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "0000000000004CF1"
+					stage: "era_late"
+					team_reward: false
+					type: "gamestage"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Ключ эпохи"
+			tasks: [
+				{
+					id: "0000000000004CC9"
+					type: "item"
+					item: "gtceu:luv_machine_hull"
+				}
+				{
+					id: "0000000000004CCA"
+					type: "item"
+					item: "gtceu:luv_electric_motor"
+				}
+			]
+			title: "Корпус и мотор LuV"
+			x: 0.0d
+			y: 6.6d
+		}
+		{
+			dependencies: [
+				"0000000000004C03"
+				"0000000000004C07"
+				"0000000000004C40"
+			]
+			description: [
+				"Люк энергии LuV. Сборочная линия на 7680 EU/т. Сканер перед этим смотрит люк IV."
+				"В рецепте корпус, кабель ниобий-титана, чипы HPIC, мейнфрейм LuV, две катушки, натрий-калий и припой."
+			]
+			icon: "gtceu:luv_energy_input_hatch"
+			id: "0000000000004C20"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Ввод 32768 EU/т"
+			tasks: [
+				{
+					id: "0000000000004CCB"
+					type: "item"
+					item: "gtceu:luv_energy_input_hatch"
+				}
+			]
+			title: "Люк энергии LuV"
+			x: 0.0d
+			y: 8.2d
+		}
+	]
+	subtitle: "Линия собирает мотор"
+	title: "8. LuV"
+}
