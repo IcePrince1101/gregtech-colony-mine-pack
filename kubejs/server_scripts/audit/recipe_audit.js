@@ -439,7 +439,19 @@ ServerEvents.loaded(function (event) {
     'gtceu:luv_voltage_coil',
     'gtceu:luv_machine_hull',
     'gtceu:luv_electric_motor',
-    'gtceu:luv_energy_input_hatch'
+    'gtceu:luv_energy_input_hatch',
+    'gtceu:naquadah_ingot',
+    'gtceu:naquadah_coil_block',
+    'gtceu:trinium_ingot',
+    'gtceu:naquadah_alloy_ingot',
+    'gtceu:vanadium_gallium_ingot',
+    'gtceu:vanadium_gallium_single_cable',
+    'gtceu:polybenzimidazole_plate',
+    'gtceu:quantum_processor_mainframe',
+    'gtceu:zpm_machine_hull',
+    'gtceu:europium_ingot',
+    'gtceu:yttrium_barium_cuprate_ingot',
+    'gtceu:uv_machine_hull'
   ]
   if (itemRegistry) {
     let ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')

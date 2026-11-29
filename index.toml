@@ -10,7 +10,7 @@ hash = "7d3c49d7e7e727780c29a20201b7dd4696c8948def989a1fe9095bc342b90557"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/achievements.snbt"
-hash = "124ede2c0d5f23eb8faa4bd1546d08539b62c78770eefee7fb621d8d9a2a1995"
+hash = "0069d5d3f2e6658eeb409e0ae6f942645d5628c64e54b45b358d75fca3eb0b9f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bronze_draft.snbt"
@@ -41,8 +41,8 @@ file = "config/ftbquests/quests/chapters/iv_draft.snbt"
 hash = "81b5c30d977aaa2d2f5327b53bfc22d9b28da0019acf208637d45ccaa95f7081"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/late.snbt"
-hash = "422286e33dc5b7fa4534e655587d350fbe9b70b071989a673f356360e5b95bbb"
+file = "config/ftbquests/quests/chapters/late_draft.snbt"
+hash = "b9de6036643d8a73a1edfe421dcc5ecd29c059bbfcd4bd51d747de2eb383cecb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/luv_draft.snbt"
@@ -73,10 +73,6 @@ file = "config/ftbquests/quests/data.snbt"
 hash = "e5aa466983467a0d0378dfac41688ed86d876ebb1f9d75045c30a779398bdb21"
 
 [[files]]
-file = "config/ftbquests/quests/reward_tables/00_start.snbt"
-hash = "694e805e973cd6d1b9823e85d444fa2c7e71691b273b23efe704ff577e98872d"
-
-[[files]]
 file = "config/ftbquests/quests/reward_tables/01_hand.snbt"
 hash = "5e3d7bebeb870940d77bee5cede23fb93b5cb09a52cf20196d66fc45365835e3"
 
@@ -85,40 +81,12 @@ file = "config/ftbquests/quests/reward_tables/02_coke.snbt"
 hash = "c620c5d8023da2be494140a22857af73211663d7e5352899d12bb5b1ef604476"
 
 [[files]]
-file = "config/ftbquests/quests/reward_tables/03_pbf.snbt"
-hash = "09253828c5c3592c3e12f9c4ba2e89ea9b455efbb1d851a472d9d85fb84b16fa"
-
-[[files]]
 file = "config/ftbquests/quests/reward_tables/04_steam.snbt"
 hash = "3b564a3ba5e4f354b2843410682770809f106367b652e91313de8876b855a91f"
 
 [[files]]
-file = "config/ftbquests/quests/reward_tables/05_resin.snbt"
-hash = "4962e5eb78fa4bab157f7835740365ebe1d4d2a267ed815ca904cae340857b60"
-
-[[files]]
 file = "config/ftbquests/quests/reward_tables/06_lv.snbt"
 hash = "1eb298dd6ccc4eb74c28473a2b02f74c19a38961389072e29f759d887bef3844"
-
-[[files]]
-file = "config/ftbquests/quests/reward_tables/07_mv.snbt"
-hash = "9eb5ca240bc64dcacaee7130ad25f00ff5bed2bff2f004cd6dc53dd55d5953c7"
-
-[[files]]
-file = "config/ftbquests/quests/reward_tables/08_hv.snbt"
-hash = "5b98bc1bfbd0af5ca9c53daa92802936b99affccec9f8f65e1d1d1c4d7019ef9"
-
-[[files]]
-file = "config/ftbquests/quests/reward_tables/09_ev.snbt"
-hash = "4b1748115ced34490f05b79649727fc23bfc350804c717d9040bbee6e25f3dc9"
-
-[[files]]
-file = "config/ftbquests/quests/reward_tables/10_iv.snbt"
-hash = "51db0baeaa5233c15319450a8572bf39477c64d0fe8b07b34d126ab3a496b175"
-
-[[files]]
-file = "config/ftbquests/quests/reward_tables/11_late.snbt"
-hash = "557148a56bd3f39230b078b6ed9e7bc9528874fab074afdb8fb5b911d7d90ed6"
 
 [[files]]
 file = "config/gregtech_colony.json"
@@ -182,7 +150,7 @@ hash = "dadbf21b18c54636de3ed840393b6c5ca05ec286f51a1e80208a80a9b362af1e"
 
 [[files]]
 file = "kubejs/server_scripts/audit/recipe_audit.js"
-hash = "6e2c41ef2cdf80f52f443adc61649d8b38c2785014554881487379b04e0bf0a2"
+hash = "926e7acbed80e6d1ddfcbcc8da431dfeae4af9d9edb231942b2090f7d1c92f5b"
 
 [[files]]
 file = "kubejs/server_scripts/eras/ev.js"
