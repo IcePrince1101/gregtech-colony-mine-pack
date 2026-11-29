@@ -295,6 +295,78 @@
 			x: 10.8d
 			y: 3.6d
 		}
+		{
+			description: [
+				"Сдай 64 слитка нержавейки."
+				"Награда: скоро."
+			]
+			icon: "gtceu:stainless_steel_ingot"
+			id: "0000000000004341"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "Высокое напряжение"
+			tasks: [
+				{
+					id: "0000000000004344"
+					consume_items: true
+					type: "item"
+					item: "gtceu:stainless_steel_ingot"
+					count: 64L
+				}
+			]
+			title: "64 нержавейки"
+			x: 14.4d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Сдай 32 продвинутые схемы."
+				"Награда: скоро."
+			]
+			icon: "gtceu:advanced_integrated_circuit"
+			id: "0000000000004342"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "Высокое напряжение"
+			tasks: [
+				{
+					id: "0000000000004345"
+					consume_items: true
+					type: "item"
+					item: "gtceu:advanced_integrated_circuit"
+					count: 32L
+				}
+			]
+			title: "32 схемы HV"
+			x: 14.4d
+			y: 1.8d
+		}
+		{
+			description: [
+				"Сдай 32 мотора HV."
+				"Награда: скоро."
+			]
+			icon: "gtceu:hv_electric_motor"
+			id: "0000000000004343"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "Высокое напряжение"
+			tasks: [
+				{
+					id: "0000000000004346"
+					consume_items: true
+					type: "item"
+					item: "gtceu:hv_electric_motor"
+					count: 32L
+				}
+			]
+			title: "32 мотора HV"
+			x: 14.4d
+			y: 3.6d
+		}
 	]
 	subtitle: "Награда: скоро."
 	title: "Достижения"

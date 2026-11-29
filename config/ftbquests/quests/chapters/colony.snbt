@@ -71,38 +71,6 @@
 			x: 0
 			y: 4.8f
 		}
-		{
-			dependencies: [
-				"000000000000454D"
-				"000000000000303F"
-			]
-			description: [
-				"Алхимик варит зелья для жителей. Это пересечение с магией колонии, не с Blood Magic и не с реактором HV. Ингредиенты он берёт со склада."
-			]
-			icon: "minecolonies:blockhutalchemist"
-			id: "000000000000307B"
-			rewards: [
-				{
-					id: "00000000000030EB"
-					table_id: 12443
-					team_reward: false
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 1.0d
-			subtitle: "Зелья колонии"
-			tasks: [
-				{
-					id: "000000000000307C"
-					type: "item"
-					item: "minecolonies:blockhutalchemist"
-				}
-			]
-			title: "Хижина алхимика"
-			x: 2.4f
-			y: 6.4f
-		}
 	]
 	subtitle: "MineColonies"
 	title: "Колония"

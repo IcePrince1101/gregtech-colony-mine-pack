@@ -10,7 +10,7 @@ hash = "7d3c49d7e7e727780c29a20201b7dd4696c8948def989a1fe9095bc342b90557"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/achievements.snbt"
-hash = "f1d3de5a8660a6117e26d60ac69fa51435b2b8b81559c2d9f492f75c08714250"
+hash = "9dfbb310296ca958f7eaedcddc3bcf62610a471bb40bb986dc6ef180570e08b7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bronze_draft.snbt"
@@ -18,11 +18,11 @@ hash = "d6dc3039a0c5d1ff06dc02eb8e2346fde670913c1819c6713668c711e99ad72d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/colony.snbt"
-hash = "8eda60e776b8a4584819b370f5a2cbd20230b9d8dd06e0c706624e85c2c06da7"
+hash = "b375bede0a95e32c4fe5ae5c6c4bc3032f548dbda07952549ec76a95e7d8f2df"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeons.snbt"
-hash = "20b86c10d738962a198cbebd1cf32a1b950b28e4f9960990c248da86ba3da570"
+hash = "1e4eb66c73069aa3a2e4b52439c6985f4d4e4562b436ff9a4321e59b0443856b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/energy.snbt"
@@ -30,11 +30,11 @@ hash = "5370a1ebbe0bdf067e60831f556a2eaa88da1cc2bf7059e0334d262bf8cbe415"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ev.snbt"
-hash = "e19d2415157c2eb3f5d8b309b6d006231031d000e99fdbc27c46b13b1e4e3058"
+hash = "0241700a0dcdfda422458e98f52256b9c4a6633ee92e0a76380322f7d4078b16"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/hv.snbt"
-hash = "962e546b956f66dd7944f618d532235acb44bfa32b1042936e9eaa8d03a9d1ff"
+file = "config/ftbquests/quests/chapters/hv_draft.snbt"
+hash = "893e7f1a95ed6ba398ee4b1b7af6a34b50b31d25e8a4392a9f1687870927e864"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/iv.snbt"
@@ -50,7 +50,7 @@ hash = "64d4169e8f8c4e482206cac13b650901fd0290f82b62fb9b800739bd7e205f0b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magic.snbt"
-hash = "966f1b4fe186ad797742a534b1f14a9ac109672606f2682e7cdb8896b52fbe18"
+hash = "e17b19242fd92798b1c0c15757da0b57a99203b1d1bb2e0afb442d4ea1d5bf45"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magic_energy.snbt"
@@ -178,7 +178,7 @@ hash = "dadbf21b18c54636de3ed840393b6c5ca05ec286f51a1e80208a80a9b362af1e"
 
 [[files]]
 file = "kubejs/server_scripts/audit/recipe_audit.js"
-hash = "8a91fe17449d81637cb08acaec0bc6b4b646b939e7ed193111145c0a05c88f7d"
+hash = "20c0bb986c0726c97c46306e2a997571e48956f1a66856025cc6482bfdfceabe"
 
 [[files]]
 file = "kubejs/server_scripts/eras/ev.js"
@@ -186,7 +186,7 @@ hash = "e12ab9a0277e9eb6293fe2ed4b406487760ce977bf48353167049c220d206eb2"
 
 [[files]]
 file = "kubejs/server_scripts/eras/hv.js"
-hash = "21d2b96c139c0f8f3a1eb286d80f23004fd152743f7387ae8f72d6ad8e427095"
+hash = "d75e400c63ae7addf92f6a0cd704c0cc247bd340c210b0e953eed88c3eef9cdc"
 
 [[files]]
 file = "kubejs/server_scripts/eras/iv.js"

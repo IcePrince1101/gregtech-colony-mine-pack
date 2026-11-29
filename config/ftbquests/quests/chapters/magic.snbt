@@ -137,38 +137,6 @@
 		}
 		{
 			dependencies: [
-				"0000000000004708"
-				"000000000000303F"
-			]
-			description: [
-				"Кузница принимает арканные материалы и поднимает тир предмета. Она не штампует корпуса HV. Имеет смысл, когда высокое напряжение уже кормит базу и есть что усиливать."
-			]
-			icon: "forbidden_arcanus:hephaestus_forge"
-			id: "0000000000003069"
-			rewards: [
-				{
-					id: "00000000000030E2"
-					table_id: 12443
-					team_reward: false
-					type: "random"
-				}
-			]
-			shape: "pentagon"
-			size: 1.0d
-			subtitle: "Усиление, не конвейер"
-			tasks: [
-				{
-					id: "000000000000306A"
-					type: "item"
-					item: "forbidden_arcanus:hephaestus_forge"
-				}
-			]
-			title: "Кузница Гефеста"
-			x: 10.4f
-			y: 1.6f
-		}
-		{
-			dependencies: [
 				"0000000000004409"
 			]
 			description: [

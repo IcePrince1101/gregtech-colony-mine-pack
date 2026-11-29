@@ -1,0 +1,609 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "hv_draft"
+	group: "000000000000309F"
+	icon: "gtceu:filter_casing"
+	id: "00000000000041F7"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"0000000000004840"
+			]
+			description: [
+				"Слиток нержавейки. Пыль мешается на 120 EU/т, домна принимает её на 1700 K и те же 120 EU/т."
+				"Катушки купроникеля это держат. Азот в домне сокращает время."
+			]
+			icon: "gtceu:stainless_steel_ingot"
+			id: "0000000000004901"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Сталь эпохи"
+			tasks: [
+				{
+					id: "00000000000049C1"
+					type: "item"
+					item: "gtceu:stainless_steel_ingot"
+				}
+			]
+			title: "Нержавейка"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0000000000004840"
+			]
+			description: [
+				"Пластина полиэтилена. Этилен гонится из этанола в химреакторе MV на 120 EU/т, сам пластик собирается на 30 EU/т."
+				"Без этой пластины корпус HV не складывается."
+			]
+			icon: "gtceu:polyethylene_plate"
+			id: "0000000000004902"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Пластик корпуса"
+			tasks: [
+				{
+					id: "00000000000049C2"
+					type: "item"
+					item: "gtceu:polyethylene_plate"
+				}
+			]
+			title: "Полиэтилен"
+			x: 4.6d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0000000000004840"
+			]
+			description: [
+				"Одиночный золотой кабель. На нём работают машины HV, 512 EU/т."
+			]
+			icon: "gtceu:gold_single_cable"
+			id: "0000000000004903"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Линия 512 EU/т"
+			tasks: [
+				{
+					id: "00000000000049C3"
+					type: "item"
+					item: "gtceu:gold_single_cable"
+				}
+			]
+			title: "Золотой кабель"
+			x: -4.6d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0000000000004901"
+				"0000000000004902"
+				"0000000000004903"
+			]
+			description: [
+				"Корпус HV. Пластины полиэтилена и нержавейки, золотой кабель и корпус из нержавеющих пластин."
+			]
+			icon: "gtceu:hv_machine_hull"
+			id: "0000000000004904"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "512 EU/т"
+			tasks: [
+				{
+					id: "00000000000049C4"
+					type: "item"
+					item: "gtceu:hv_machine_hull"
+				}
+			]
+			title: "Корпус HV"
+			x: 0.0d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"0000000000004904"
+			]
+			description: [
+				"Мотор HV. Двойной серебряный кабель, двойной провод электрума, стержни нержавейки и магнитной стали."
+				"Собирается на верстаке."
+			]
+			icon: "gtceu:hv_electric_motor"
+			id: "0000000000004905"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Привод"
+			tasks: [
+				{
+					id: "00000000000049C5"
+					type: "item"
+					item: "gtceu:hv_electric_motor"
+				}
+			]
+			title: "Мотор HV"
+			x: 0.0d
+			y: 3.2d
+		}
+		{
+			dependencies: [
+				"0000000000004905"
+			]
+			description: [
+				"Насос HV. Мотор, стальной ротор, нержавеющая труба и золотой кабель."
+				"Корпус фильтра ставит два таких насоса."
+			]
+			icon: "gtceu:hv_electric_pump"
+			id: "0000000000004906"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "К фильтру"
+			tasks: [
+				{
+					id: "00000000000049C6"
+					type: "item"
+					item: "gtceu:hv_electric_pump"
+				}
+			]
+			title: "Насос HV"
+			x: 0.0d
+			y: 4.8d
+		}
+		{
+			dependencies: [
+				"0000000000004840"
+			]
+			description: [
+				"Продвинутая интегральная схема. Пластины логики и памяти гравируются лазером на 120 EU/т, сама схема собирается на 30 EU/т."
+				"Чистая комната для этой платы не нужна."
+			]
+			icon: "gtceu:advanced_integrated_circuit"
+			id: "0000000000004907"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Схема HV"
+			tasks: [
+				{
+					id: "00000000000049C7"
+					type: "item"
+					item: "gtceu:advanced_integrated_circuit"
+				}
+			]
+			title: "Продвинутая схема"
+			x: 4.6d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"0000000000004903"
+				"0000000000004904"
+				"0000000000004905"
+				"0000000000004907"
+			]
+			description: [
+				"Паровая турбина HV отдаёт 512 EU/т."
+				"Этим током питаются сборщик и резак, пока люк HV ещё не собран."
+			]
+			icon: "gtceu:hv_steam_turbine"
+			id: "0000000000004908"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Первый ток HV"
+			tasks: [
+				{
+					id: "00000000000049C8"
+					type: "item"
+					item: "gtceu:hv_steam_turbine"
+				}
+			]
+			title: "Паровая турбина HV"
+			x: -4.6d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"0000000000004840"
+			]
+			description: [
+				"Деорум. Верстак: золото, уголь, пыль арканного кристалла и пыль мундабитура."
+			]
+			icon: "forbidden_arcanus:deorum_ingot"
+			id: "0000000000004910"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Forbidden and Arcanus"
+			tasks: [
+				{
+					id: "00000000000049C9"
+					type: "item"
+					item: "forbidden_arcanus:deorum_ingot"
+				}
+			]
+			title: "Деорум"
+			x: 8.4d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0000000000004840"
+			]
+			description: [
+				"Вентилятор в корпусе Create. Корпус фильтра ставит его по углам."
+			]
+			icon: "create:encased_fan"
+			id: "0000000000004911"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Create"
+			tasks: [
+				{
+					id: "00000000000049CA"
+					type: "item"
+					item: "create:encased_fan"
+				}
+			]
+			title: "Вентилятор"
+			x: 8.4d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"0000000000004904"
+				"0000000000004906"
+				"0000000000004910"
+				"0000000000004911"
+			]
+			description: [
+				"Корпус фильтра чистой комнаты. Вентилятор Create, деорум, насос HV и корпус HV."
+				"Нарезка чипов LPIC идёт только внутри такой комнаты."
+			]
+			icon: "gtceu:filter_casing"
+			id: "0000000000004940"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "00000000000049F1"
+					stage: "era_hv"
+					team_reward: false
+					type: "gamestage"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Ключ эпохи"
+			tasks: [
+				{
+					id: "00000000000049CB"
+					type: "item"
+					item: "gtceu:filter_casing"
+				}
+			]
+			title: "Корпус фильтра"
+			x: 0.0d
+			y: 6.6d
+		}
+		{
+			dependencies: [
+				"0000000000004940"
+				"0000000000004905"
+				"0000000000004907"
+			]
+			description: [
+				"Контроллер чистой комнаты. Фильтры, нержавеющие роторы, моторы HV и продвинутая схема."
+				"Комната собирается из корпусов фильтра."
+			]
+			icon: "gtceu:cleanroom"
+			id: "0000000000004920"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "После ключа"
+			tasks: [
+				{
+					id: "00000000000049CC"
+					type: "item"
+					item: "gtceu:cleanroom"
+				}
+			]
+			title: "Чистая комната"
+			x: 0.0d
+			y: 8.2d
+		}
+		{
+			dependencies: [
+				"0000000000004920"
+				"0000000000004908"
+			]
+			description: [
+				"Катушка HV и чип LPIC. Оба рецепта на 480 EU/т, их кормит турбина."
+				"Катушка просит тонкую проволоку чёрной стали. Чип режется только в чистой комнате."
+			]
+			icon: "gtceu:hv_voltage_coil"
+			id: "0000000000004921"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Для люка"
+			tasks: [
+				{
+					id: "00000000000049CD"
+					type: "item"
+					item: "gtceu:hv_voltage_coil"
+				}
+				{
+					id: "00000000000049CE"
+					type: "item"
+					item: "gtceu:lpic_chip"
+				}
+			]
+			title: "Катушка и чип"
+			x: -4.6d
+			y: 8.2d
+		}
+		{
+			dependencies: [
+				"0000000000004904"
+				"0000000000004921"
+			]
+			description: [
+				"Люк энергии HV. Корпус, золотой кабель, катушка, два чипа LPIC и жидкий натрий-калий."
+				"Сборщик делает его на 480 EU/т. Через люк домна принимает рецепты этой эпохи."
+			]
+			icon: "gtceu:hv_energy_input_hatch"
+			id: "0000000000004922"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Ввод 512 EU/т"
+			tasks: [
+				{
+					id: "00000000000049CF"
+					type: "item"
+					item: "gtceu:hv_energy_input_hatch"
+				}
+			]
+			title: "Люк энергии HV"
+			x: -4.6d
+			y: 9.8d
+		}
+		{
+			dependencies: [
+				"0000000000004922"
+			]
+			description: [
+				"Кантал. Домна на 1800 K и 480 EU/т выдаёт горячий слиток, морозильник остужает его на 120 EU/т."
+				"Катушка кантала собирается на 120 EU/т и греет печь до 2700 K."
+			]
+			icon: "gtceu:kanthal_ingot"
+			id: "0000000000004923"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Следующие катушки"
+			tasks: [
+				{
+					id: "00000000000049D0"
+					type: "item"
+					item: "gtceu:kanthal_ingot"
+				}
+				{
+					id: "00000000000049D1"
+					type: "item"
+					item: "gtceu:kanthal_coil_block"
+				}
+			]
+			title: "Кантал"
+			x: 0.0d
+			y: 9.8d
+		}
+		{
+			dependencies: [
+				"0000000000004905"
+			]
+			description: [
+				"Конвейер и роборука HV. Рука ставится в сборщик эпохи."
+			]
+			icon: "gtceu:hv_robot_arm"
+			id: "0000000000004930"
+			optional: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Детали станков"
+			tasks: [
+				{
+					id: "00000000000049D2"
+					type: "item"
+					item: "gtceu:hv_conveyor_module"
+				}
+				{
+					id: "00000000000049D3"
+					type: "item"
+					item: "gtceu:hv_robot_arm"
+				}
+			]
+			title: "Конвейер и рука"
+			x: 4.6d
+			y: 3.2d
+		}
+		{
+			dependencies: [
+				"0000000000004907"
+			]
+			description: [
+				"Автокрафт ME. Ячейка 16k, блок крафта и молекулярный сборщик просят продвинутую схему."
+				"Сеть по-прежнему не даёт EU."
+			]
+			icon: "ae2:molecular_assembler"
+			id: "0000000000004931"
+			optional: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Applied Energistics"
+			tasks: [
+				{
+					id: "00000000000049D4"
+					type: "item"
+					item: "ae2:cell_component_16k"
+				}
+				{
+					id: "00000000000049D5"
+					type: "item"
+					item: "ae2:crafting_unit"
+				}
+				{
+					id: "00000000000049D6"
+					type: "item"
+					item: "ae2:molecular_assembler"
+				}
+			]
+			title: "Автокрафт ME"
+			x: 4.6d
+			y: 4.8d
+		}
+		{
+			dependencies: [
+				"0000000000004708"
+				"0000000000004907"
+			]
+			description: [
+				"Кузница принимает арканные материалы и поднимает тир предмета. Она не штампует корпуса HV. Имеет смысл, когда высокое напряжение уже кормит базу и есть что усиливать."
+			]
+			icon: "forbidden_arcanus:hephaestus_forge"
+			id: "0000000000003069"
+			optional: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Усиление, не конвейер"
+			tasks: [
+				{
+					id: "000000000000306A"
+					type: "item"
+					item: "forbidden_arcanus:hephaestus_forge"
+				}
+			]
+			title: "Кузница Гефеста"
+			x: 8.4d
+			y: 3.2d
+		}
+		{
+			dependencies: [
+				"000000000000454D"
+				"0000000000004907"
+			]
+			description: [
+				"Алхимик варит зелья для жителей. Это пересечение с магией колонии, не с Blood Magic и не с реактором HV. Ингредиенты он берёт со склада."
+			]
+			icon: "minecolonies:blockhutalchemist"
+			id: "000000000000307B"
+			optional: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Зелья колонии"
+			tasks: [
+				{
+					id: "000000000000307C"
+					type: "item"
+					item: "minecolonies:blockhutalchemist"
+				}
+			]
+			title: "Хижина алхимика"
+			x: 8.4d
+			y: 4.8d
+		}
+		{
+			dependencies: [
+				"000000000000454E"
+				"0000000000004940"
+			]
+			description: [
+				"Печёночник растёт в Сумеречном лесу. Портал в измерение пускает только после высокой эпохи: раньше измерение выталкивает обратно. Рыцарский металл, огненный металл и стальной лист из сундуков леса тоже ждут эту отметку."
+			]
+			icon: "twilightforest:liveroot"
+			id: "0000000000003085"
+			optional: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Сумеречный лес"
+			tasks: [
+				{
+					id: "0000000000003086"
+					type: "item"
+					item: "twilightforest:liveroot"
+				}
+			]
+			title: "Печёночник"
+			x: -4.6d
+			y: 3.2d
+		}
+		{
+			dependencies: [
+				"0000000000003085"
+			]
+			description: [
+				"Измерение Сумеречного леса открывается порталом, но квест засчитает само пребывание там. Боссы леса идут лестницей внутри мода."
+			]
+			icon: "twilightforest:magic_map"
+			id: "0000000000003087"
+			optional: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Измерение леса"
+			tasks: [
+				{
+					id: "0000000000003088"
+					type: "dimension"
+					dimension: "twilightforest:twilight_forest"
+				}
+			]
+			title: "Войти в чащу"
+			x: -4.6d
+			y: 4.8d
+		}
+		{
+			dependencies: [
+				"0000000000004907"
+			]
+			description: [
+				"Сфера мастера крови. Алтарь третьего уровня принимает продвинутую схему."
+			]
+			icon: "bloodmagic:masterbloodorb"
+			id: "0000000000004932"
+			optional: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Blood Magic"
+			tasks: [
+				{
+					id: "00000000000049D7"
+					type: "item"
+					item: "bloodmagic:masterbloodorb"
+				}
+			]
+			title: "Сфера мастера"
+			x: 8.4d
+			y: 6.6d
+		}
+	]
+	subtitle: "Четыре ветки к чистой комнате"
+	title: "5. HV"
+}

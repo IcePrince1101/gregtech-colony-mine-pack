@@ -2,6 +2,26 @@
 // Ключ эпохи: корпус фильтра чистой комнаты требует деорум и вентилятор Create.
 
 ServerEvents.recipes(function (event) {
+  // Ванильный обжиг нержавейки на 480 EU. До корпуса HV такого тока нет:
+  // люк HV собирается из этой же стали. Катушки купроникеля держат 1700 K.
+  event.remove({ id: 'gtceu:electric_blast_furnace/blast_stainless_steel' })
+  event.remove({ id: 'gtceu:electric_blast_furnace/blast_stainless_steel_gas' })
+  event.recipes.gtceu.electric_blast_furnace('blast_stainless_steel')
+    .itemInputs('gtceu:stainless_steel_dust')
+    .circuit(1)
+    .itemOutputs('gtceu:stainless_steel_ingot')
+    .blastFurnaceTemp(1700)
+    .duration(1100)
+    .EUt(120)
+  event.recipes.gtceu.electric_blast_furnace('blast_stainless_steel_gas')
+    .itemInputs('gtceu:stainless_steel_dust')
+    .inputFluids(Fluid.of('gtceu:nitrogen', 1000))
+    .circuit(2)
+    .itemOutputs('gtceu:stainless_steel_ingot')
+    .blastFurnaceTemp(1700)
+    .duration(737)
+    .EUt(120)
+
   event.remove({ output: 'gtceu:filter_casing' })
   event.shaped('gtceu:filter_casing', ['FDF', 'PHP', 'FDF'], {
     F: 'create:encased_fan',
