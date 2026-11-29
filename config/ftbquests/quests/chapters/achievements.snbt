@@ -655,6 +655,29 @@
 			x: 28.8d
 			y: 3.6d
 		}
+		{
+			description: [
+				"Сдай корпус UV."
+				"Награда: скоро."
+			]
+			icon: "gtceu:uv_machine_hull"
+			id: "0000000000004391"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "Термояд"
+			tasks: [
+				{
+					id: "0000000000004392"
+					consume_items: true
+					type: "item"
+					item: "gtceu:uv_machine_hull"
+				}
+			]
+			title: "Корпус UV"
+			x: 32.4d
+			y: 1.8d
+		}
 	]
 	subtitle: "Награда: скоро."
 	title: "Достижения"
