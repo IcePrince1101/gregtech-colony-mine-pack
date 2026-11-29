@@ -1,0 +1,552 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "ev_draft"
+	group: "000000000000309F"
+	icon: "gtceu:tungsten_steel_ingot"
+	id: "00000000000041F8"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"0000000000004923"
+			]
+			description: [
+				"Слиток титана. Домна на 1941 K и 480 EU/т, катушки кантала. Слиток выходит горячим, морозильник остужает его на 480 EU/т."
+				"Из титана корпус EV."
+			]
+			icon: "gtceu:titanium_ingot"
+			id: "0000000000004A01"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Металл корпуса"
+			tasks: [
+				{
+					id: "0000000000004AC1"
+					type: "item"
+					item: "gtceu:titanium_ingot"
+				}
+			]
+			title: "Титан"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0000000000004923"
+			]
+			description: [
+				"Нихром. Домна на 2700 K и 480 EU/т, те же катушки кантала. Горячий слиток стынет на 480 EU/т."
+			]
+			icon: "gtceu:nichrome_ingot"
+			id: "0000000000004A02"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Провод катушки"
+			tasks: [
+				{
+					id: "0000000000004AC2"
+					type: "item"
+					item: "gtceu:nichrome_ingot"
+				}
+			]
+			title: "Нихром"
+			x: 4.6d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0000000000004A02"
+			]
+			description: [
+				"Катушка нихрома. Сборщик на 480 EU/т. Греет печь до 3600 K."
+			]
+			icon: "gtceu:nichrome_coil_block"
+			id: "0000000000004A03"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "3600 K"
+			tasks: [
+				{
+					id: "0000000000004AC3"
+					type: "item"
+					item: "gtceu:nichrome_coil_block"
+				}
+			]
+			title: "Катушка нихрома"
+			x: 4.6d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"0000000000004923"
+			]
+			description: [
+				"Одиночный алюминиевый кабель. На нём работают машины EV, 2048 EU/т."
+			]
+			icon: "gtceu:aluminium_single_cable"
+			id: "0000000000004A04"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Линия 2048 EU/т"
+			tasks: [
+				{
+					id: "0000000000004AC4"
+					type: "item"
+					item: "gtceu:aluminium_single_cable"
+				}
+			]
+			title: "Алюминиевый кабель"
+			x: -4.6d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0000000000004A01"
+				"0000000000004A04"
+			]
+			description: [
+				"Корпус EV. Пластины полиэтилена и титана, алюминиевый кабель и корпус из титановых пластин."
+			]
+			icon: "gtceu:ev_machine_hull"
+			id: "0000000000004A05"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "2048 EU/т"
+			tasks: [
+				{
+					id: "0000000000004AC5"
+					type: "item"
+					item: "gtceu:ev_machine_hull"
+				}
+			]
+			title: "Корпус EV"
+			x: 0.0d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"0000000000004A05"
+			]
+			description: [
+				"Мотор EV. Двойной алюминиевый кабель, двойной провод кантала, титановый стержень и магнитный неодим."
+				"Неодим плавится на 120 EU/т и 1297 K. Собирается на верстаке."
+			]
+			icon: "gtceu:ev_electric_motor"
+			id: "0000000000004A06"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Привод"
+			tasks: [
+				{
+					id: "0000000000004AC6"
+					type: "item"
+					item: "gtceu:ev_electric_motor"
+				}
+			]
+			title: "Мотор EV"
+			x: 0.0d
+			y: 3.2d
+		}
+		{
+			dependencies: [
+				"0000000000004920"
+			]
+			description: [
+				"Микропроцессорный компьютер, схема EV. Собирается в чистой комнате на 120 EU/т из пластиковой платы и процессорной сборки HV."
+			]
+			icon: "gtceu:micro_processor_computer"
+			id: "0000000000004A07"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Схема EV"
+			tasks: [
+				{
+					id: "0000000000004AC7"
+					type: "item"
+					item: "gtceu:micro_processor_computer"
+				}
+			]
+			title: "Компьютер EV"
+			x: 8.4d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0000000000004923"
+			]
+			description: [
+				"Пыль иесниума. Вольфрамосталь в этой сборке плавится только с ней."
+			]
+			icon: "occultism:iesnium_dust"
+			id: "0000000000004A08"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Occultism"
+			tasks: [
+				{
+					id: "0000000000004AC8"
+					type: "item"
+					item: "occultism:iesnium_dust"
+				}
+			]
+			title: "Иесниум"
+			x: 8.4d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"0000000000004A03"
+			]
+			description: [
+				"Слиток вольфрама. Домна на 3600 K и 480 EU/т, катушки нихрома. Горячий слиток стынет на 480 EU/т."
+			]
+			icon: "gtceu:tungsten_ingot"
+			id: "0000000000004A09"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "К сплаву"
+			tasks: [
+				{
+					id: "0000000000004AC9"
+					type: "item"
+					item: "gtceu:tungsten_ingot"
+				}
+			]
+			title: "Вольфрам"
+			x: 4.6d
+			y: 3.2d
+		}
+		{
+			dependencies: [
+				"0000000000004A03"
+				"0000000000004A08"
+				"0000000000004A09"
+			]
+			description: [
+				"Вольфрамосталь. Домна на 3000 K и 480 EU/т: слиток вольфрама, слиток стали и пыль иесниума."
+				"Слиток выходит горячим. Морозильник остужает его на 480 EU/т."
+			]
+			icon: "gtceu:tungsten_steel_ingot"
+			id: "0000000000004A40"
+			rewards: [
+				{
+					auto: "invisible"
+					id: "0000000000004AF1"
+					stage: "era_ev"
+					team_reward: false
+					type: "gamestage"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Ключ эпохи"
+			tasks: [
+				{
+					id: "0000000000004ACA"
+					type: "item"
+					item: "gtceu:tungsten_steel_ingot"
+				}
+			]
+			title: "Вольфрамосталь"
+			x: 0.0d
+			y: 6.6d
+		}
+		{
+			dependencies: [
+				"0000000000004920"
+				"0000000000004A40"
+			]
+			description: [
+				"Чип PIC. Пластина гравируется на 480 EU/т и режется в чистой комнате на 480 EU/т."
+				"Из него собирается трансформатор EV."
+			]
+			icon: "gtceu:mpic_chip"
+			id: "0000000000004A20"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "После ключа"
+			tasks: [
+				{
+					id: "0000000000004ACB"
+					type: "item"
+					item: "gtceu:mpic_chip"
+				}
+			]
+			title: "Чип PIC"
+			x: -4.6d
+			y: 8.2d
+		}
+		{
+			dependencies: [
+				"0000000000004A40"
+			]
+			description: [
+				"Одиночный платиновый кабель. Трансформатор EV поднимает через него четыре ампера HV в один ампер EV."
+			]
+			icon: "gtceu:platinum_single_cable"
+			id: "0000000000004A21"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Кабель ступенью выше"
+			tasks: [
+				{
+					id: "0000000000004ACC"
+					type: "item"
+					item: "gtceu:platinum_single_cable"
+				}
+			]
+			title: "Платиновый кабель"
+			x: 0.0d
+			y: 8.2d
+		}
+		{
+			dependencies: [
+				"0000000000004A05"
+				"0000000000004A20"
+				"0000000000004A21"
+			]
+			description: [
+				"Трансформатор EV. Четыре ампера HV становятся одним ампером EV, 2048 EU/т."
+				"Пока люка EV нет, им кормят сборщик эпохи."
+			]
+			icon: "gtceu:ev_transformer_1a"
+			id: "0000000000004A22"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Первый ток EV"
+			tasks: [
+				{
+					id: "0000000000004ACD"
+					type: "item"
+					item: "gtceu:ev_transformer_1a"
+				}
+			]
+			title: "Трансформатор EV"
+			x: -4.6d
+			y: 9.8d
+		}
+		{
+			dependencies: [
+				"0000000000004A05"
+				"0000000000004A22"
+			]
+			description: [
+				"Катушка EV и люк энергии. Оба рецепта на 1920 EU/т, их кормит трансформатор."
+				"Катушка просит магнитный неодим и тонкую платиновую проволоку. Люк ещё берёт два чипа PIC и натрий-калий."
+			]
+			icon: "gtceu:ev_energy_input_hatch"
+			id: "0000000000004A23"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "Ввод 2048 EU/т"
+			tasks: [
+				{
+					id: "0000000000004ACE"
+					type: "item"
+					item: "gtceu:ev_voltage_coil"
+				}
+				{
+					id: "0000000000004ACF"
+					type: "item"
+					item: "gtceu:ev_energy_input_hatch"
+				}
+			]
+			title: "Люк энергии EV"
+			x: 0.0d
+			y: 9.8d
+		}
+		{
+			dependencies: [
+				"0000000000004A06"
+			]
+			description: [
+				"Насос EV. Мотор, нержавеющий ротор, титановая труба и алюминиевый кабель."
+			]
+			icon: "gtceu:ev_electric_pump"
+			id: "0000000000004A30"
+			optional: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Детали станков"
+			tasks: [
+				{
+					id: "0000000000004AD0"
+					type: "item"
+					item: "gtceu:ev_electric_pump"
+				}
+			]
+			title: "Насос EV"
+			x: 0.0d
+			y: 4.8d
+		}
+		{
+			dependencies: [
+				"0000000000004A01"
+			]
+			description: [
+				"Терра-плита. В центре титановая пластина, по углам руны стихий и руна маны."
+			]
+			icon: "botania:terra_plate"
+			id: "0000000000004A31"
+			optional: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Botania"
+			tasks: [
+				{
+					id: "0000000000004AD1"
+					type: "item"
+					item: "botania:terra_plate"
+				}
+			]
+			title: "Терра-плита"
+			x: 8.4d
+			y: 3.2d
+		}
+		{
+			dependencies: [
+				"0000000000004A31"
+			]
+			description: [
+				"Портал Альвхейма. Живое дерево, самородок террастали и рама из нержавейки."
+			]
+			icon: "botania:alfheim_portal"
+			id: "0000000000004A32"
+			optional: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "За плитой"
+			tasks: [
+				{
+					id: "0000000000004AD2"
+					type: "item"
+					item: "botania:alfheim_portal"
+				}
+			]
+			title: "Портал Альвхейма"
+			x: 8.4d
+			y: 4.8d
+		}
+		{
+			dependencies: [
+				"0000000000004923"
+			]
+			description: [
+				"Фосфорная пластина. Кремниевая пластина купается в жизненной эссенции на 480 EU/т и даёт заготовку для более плотных чипов."
+			]
+			icon: "gtceu:phosphorus_wafer"
+			id: "0000000000004A33"
+			optional: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Blood Magic"
+			tasks: [
+				{
+					id: "0000000000004AD3"
+					type: "item"
+					item: "gtceu:phosphorus_wafer"
+				}
+			]
+			title: "Фосфорная пластина"
+			x: 4.6d
+			y: 4.8d
+		}
+		{
+			dependencies: [
+				"0000000000004A07"
+			]
+			description: [
+				"Квантовая связь AE2. В рецепте схема EV. Диски и автокрафт сети к этому не привязаны."
+			]
+			icon: "ae2:quantum_link"
+			id: "0000000000004A34"
+			optional: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Applied Energistics"
+			tasks: [
+				{
+					id: "0000000000004AD4"
+					type: "item"
+					item: "ae2:quantum_link"
+				}
+			]
+			title: "Квантовая связь"
+			x: -4.6d
+			y: 3.2d
+		}
+		{
+			dependencies: [
+				"0000000000003087"
+				"0000000000004A40"
+			]
+			description: [
+				"Амброзий, местное топливо и материал Эфира. Портал в небо пускает после экстремальной эпохи. Занитовые и гравититовые вещи из сундуков Эфира до этой отметки снимаются."
+			]
+			icon: "aether:ambrosium_shard"
+			id: "0000000000003089"
+			optional: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Эфир"
+			tasks: [
+				{
+					id: "000000000000308A"
+					type: "item"
+					item: "aether:ambrosium_shard"
+				}
+			]
+			title: "Осколок амброзия"
+			x: -4.6d
+			y: 4.8d
+		}
+		{
+			dependencies: [
+				"0000000000003089"
+			]
+			description: [
+				"Квест закрывается входом в Эфир. Данжи островов и боссы измерения остаются опаснее леса."
+			]
+			icon: "aether:aether_portal_frame"
+			id: "000000000000308B"
+			optional: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Измерение Эфира"
+			tasks: [
+				{
+					id: "000000000000308C"
+					type: "dimension"
+					dimension: "aether:the_aether"
+				}
+			]
+			title: "Небесный портал"
+			x: -4.6d
+			y: 6.6d
+		}
+	]
+	subtitle: "Четыре ветки к вольфрамостали"
+	title: "6. EV"
+}

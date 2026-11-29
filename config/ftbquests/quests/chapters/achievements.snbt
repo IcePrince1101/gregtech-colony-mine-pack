@@ -367,6 +367,78 @@
 			x: 14.4d
 			y: 3.6d
 		}
+		{
+			description: [
+				"Сдай 32 слитка титана."
+				"Награда: скоро."
+			]
+			icon: "gtceu:titanium_ingot"
+			id: "0000000000004351"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "Экстремальное напряжение"
+			tasks: [
+				{
+					id: "0000000000004354"
+					consume_items: true
+					type: "item"
+					item: "gtceu:titanium_ingot"
+					count: 32L
+				}
+			]
+			title: "32 титана"
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Сдай 16 слитков вольфрамостали."
+				"Награда: скоро."
+			]
+			icon: "gtceu:tungsten_steel_ingot"
+			id: "0000000000004352"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "Экстремальное напряжение"
+			tasks: [
+				{
+					id: "0000000000004355"
+					consume_items: true
+					type: "item"
+					item: "gtceu:tungsten_steel_ingot"
+					count: 16L
+				}
+			]
+			title: "16 вольфрамостали"
+			x: 18.0d
+			y: 1.8d
+		}
+		{
+			description: [
+				"Сдай 16 моторов EV."
+				"Награда: скоро."
+			]
+			icon: "gtceu:ev_electric_motor"
+			id: "0000000000004353"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "Экстремальное напряжение"
+			tasks: [
+				{
+					id: "0000000000004356"
+					consume_items: true
+					type: "item"
+					item: "gtceu:ev_electric_motor"
+					count: 16L
+				}
+			]
+			title: "16 моторов EV"
+			x: 18.0d
+			y: 3.6d
+		}
 	]
 	subtitle: "Награда: скоро."
 	title: "Достижения"
