@@ -167,6 +167,12 @@ ServerEvents.loaded(function (event) {
     'gtceu:electric_blast_furnace/blast_tungsten_gas': false,
     'gtceu:electric_blast_furnace/tungsten_steel': false,
     'gtceu:cutter/cut_pic': false,
+    'gtceu:electric_blast_furnace/blast_iridium': false,
+    'gtceu:electric_blast_furnace/blast_iridium_gas': false,
+    'gtceu:chemical_reactor/hpic_wafer': false,
+    'gtceu:cutter/cut_hpic': false,
+    'gtceu:assembler/voltage_coil_iv': false,
+    'gtceu:assembler/energy_hatch_iv': false,
     'gtceu:extractor/tin_alloy_fluid': false
   }
   let voltageCap = {
@@ -181,6 +187,12 @@ ServerEvents.loaded(function (event) {
     'gtceu:electric_blast_furnace/blast_tungsten_gas': 480,
     'gtceu:electric_blast_furnace/tungsten_steel': 480,
     'gtceu:cutter/cut_pic': 480,
+    'gtceu:electric_blast_furnace/blast_iridium': 1920,
+    'gtceu:electric_blast_furnace/blast_iridium_gas': 1920,
+    'gtceu:chemical_reactor/hpic_wafer': 1920,
+    'gtceu:cutter/cut_hpic': 1920,
+    'gtceu:assembler/voltage_coil_iv': 1920,
+    'gtceu:assembler/energy_hatch_iv': 1920,
     'gtceu:extractor/tin_alloy_fluid': 32,
     'gtceu:alloy_smelter/brass_ingot': 32
   }
@@ -383,7 +395,28 @@ ServerEvents.loaded(function (event) {
     'botania:alfheim_portal',
     'gtceu:phosphorus_wafer',
     'ae2:quantum_link',
-    'aether:ambrosium_shard'
+    'aether:ambrosium_shard',
+    'gtceu:polytetrafluoroethylene_plate',
+    'gtceu:iv_machine_hull',
+    'gtceu:micro_processor_mainframe',
+    'gtceu:iv_electric_motor',
+    'gtceu:rtm_alloy_ingot',
+    'gtceu:rtm_alloy_coil_block',
+    'gtceu:iridium_ingot',
+    'gtceu:quantum_star',
+    'gtceu:iv_sensor',
+    'gtceu:iv_emitter',
+    'gtceu:hpic_chip',
+    'gtceu:assembly_line_grating',
+    'gtceu:assembly_line_unit',
+    'botania:life_essence',
+    'gtceu:assembly_line',
+    'gtceu:iv_voltage_coil',
+    'gtceu:iv_energy_input_hatch',
+    'gtceu:iv_field_generator',
+    'endrem:witch_eye',
+    'cataclysm:monstrous_horn',
+    'cataclysm:ignitium_ingot'
   ]
   if (itemRegistry) {
     let ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
